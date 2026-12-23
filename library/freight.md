@@ -1,8 +1,14 @@
-[← Payment test](../README.md)
+[← All payment checks](../README.md) · [Test results](../README.md#how-did-verify-do)
 
 # Freight
 
-**Clear** the specific check, **request a fix** for a proven error or **review** missing evidence. Make your decision before revealing the answer.
+Choose a case. Check the pages and decide whether to clear the bill, ask a question or request a correction.
+
+- [The missing freight rate](https://n7ai.github.io/verify-payment-checks/#V03) — What amount should the carrier pay for lost weight?
+- [Free days at the port](https://n7ai.github.io/verify-payment-checks/#V16) — Are two days of charges justified?
+- [Freight already included](https://n7ai.github.io/verify-payment-checks/#V17) — Can the carrier charge for every carton?
+- [Loss inside the allowance](https://n7ai.github.io/verify-payment-checks/#V18) — Should the buyer deduct anything?
+- [Faded weight slip](https://n7ai.github.io/verify-payment-checks/#V19) — Can you tie the slip to this bill?
 
 ## V03 · The missing freight rate
 
@@ -27,6 +33,8 @@ What amount should the carrier pay for lost weight?
 
 <details>
 <summary>Compare your answer</summary>
+
+**Worked example**
 
 **Review** · The load weighed 28,640 kg. The allowance covers 143.2 kg, leaving 796.8 kg over the limit. A weight difference alone cannot price the claim.
 
@@ -58,9 +66,13 @@ Are two days of charges justified?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Clear** · Nine less seven leaves two chargeable days. The $120 bill matches.
 
 Keep the gate dates with the approved charge.
+
+**Verify v2 · Cleared** — Nine days in use, less seven free days, leaves two days at $60 each. The $120 charge matches.
 
 </details>
 
@@ -88,9 +100,13 @@ Can the carrier charge for every carton?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Request a fix** · Only 25 cartons attract the extra rate. That costs $75.
 
 Ask the carrier to remove $300.
+
+**✓ Verify v2 matched this decision.**
 
 </details>
 
@@ -118,9 +134,13 @@ Should the buyer deduct anything?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Clear** · A 60 kg loss is inside the 80 kg allowance.
 
 Leave the freight payment unchanged for this check.
+
+**✓ Verify v2 matched this decision.**
 
 </details>
 
@@ -148,9 +168,13 @@ Can you tie the slip to this bill?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Review** · The weight might be correct but it could belong to either truck.
 
 Request a legible ticket or a gate reference that links it to the bill.
+
+**✓ Verify v2 matched this decision.**
 
 </details>
 

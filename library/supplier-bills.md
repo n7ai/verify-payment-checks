@@ -1,8 +1,16 @@
-[← Payment test](../README.md)
+[← All payment checks](../README.md) · [Test results](../README.md#how-did-verify-do)
 
 # Supplier bills
 
-**Clear** the specific check, **request a fix** for a proven error or **review** missing evidence. Make your decision before revealing the answer.
+Choose a case. Check the pages and decide whether to clear the bill, ask a question or request a correction.
+
+- [The signed job](https://n7ai.github.io/verify-payment-checks/#V01) — The buyer signed off on the work. Would you release the full payment?
+- [A price missing from the order](https://n7ai.github.io/verify-payment-checks/#V05) — Would you challenge a unit price of $50.80?
+- [A new rate on old deliveries](https://n7ai.github.io/verify-payment-checks/#V06) — Does the later invoice date justify $52 for every unit?
+- [Two wrong lines, one right total](https://n7ai.github.io/verify-payment-checks/#V07) — Can the team accept a matching total?
+- [A discount on every unit](https://n7ai.github.io/verify-payment-checks/#V08) — Which items qualify for the lower price?
+- [The credit already applied](https://n7ai.github.io/verify-payment-checks/#V09) — How much of this order is left to bill?
+- [Tax before the discount](https://n7ai.github.io/verify-payment-checks/#V10) — Is the tax based on the agreed amount?
 
 ## V01 · The signed job
 
@@ -27,6 +35,8 @@ The buyer signed off on the work. Would you release the full payment?
 
 <details>
 <summary>Compare your answer</summary>
+
+**Worked example**
 
 **Request a fix** · The subtotal is ₹15,000 too high. Setup adds a separate ₹15,000 error. With tax the bill is ₹35,400 too high.
 
@@ -58,6 +68,8 @@ Would you challenge a unit price of $50.80?
 <details>
 <summary>Compare your answer</summary>
 
+**Worked example**
+
 **Clear** · 60 × $50 plus 40 × $52 gives $5,080. The blended price is right even though it never appears on the order.
 
 Leave the line unchanged and keep both receipts.
@@ -88,6 +100,8 @@ Does the later invoice date justify $52 for every unit?
 <details>
 <summary>Compare your answer</summary>
 
+**Worked example**
+
 **Request a fix** · The earlier 60 cost $2 less each. The $120 difference adds $9.60 of tax.
 
 Ask for a $129.60 reduction to $6,566.40.
@@ -116,9 +130,13 @@ Can the team accept a matching total?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Request a fix** · Parts are $60 high and service is $60 low. There is no net overcharge.
 
 Correct both lines without claiming money back.
+
+**✓ Verify v2 matched this decision.**
 
 </details>
 
@@ -146,9 +164,13 @@ Which items qualify for the lower price?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Request a fix** · The order makes all 90 eligible. The bill is $1,420 instead of $1,260 before tax.
 
 Request a $160 correction.
+
+**✓ Verify v2 matched this decision.**
 
 </details>
 
@@ -176,9 +198,13 @@ How much of this order is left to bill?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Clear** · Earlier net billing is $1,700. The last $3,300 brings the total to $5,000.
 
 Keep the credit with the earlier bill so it is applied once.
+
+**Verify v2 · Cleared** — The $300 credit reverses part of the earlier bill in this example. That leaves $1,700 already billed and $3,300 due. Confirm the reason for the credit before relying on that balance.
 
 </details>
 
@@ -204,9 +230,13 @@ Is the tax based on the agreed amount?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Request a fix** · The discounted value is ₹72,000. Under these terms tax is ₹3,600.
 
 Request a ₹400 reduction to ₹75,600.
+
+**✓ Verify v2 matched this decision.**
 
 </details>
 

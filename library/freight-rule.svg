@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="1200" height="495" font-family="Segoe UI,Arial,sans-serif">
+<title>How a freight bill drops from $375 to $75</title>
+<rect width="800" height="330" rx="18" fill="#0c2936"/>
+<g fill="#fff" font-weight="700"><text x="32" y="49" font-size="26">125 cartons shipped</text><text x="503" y="49" font-size="26">Extra freight</text></g>
+<path d="M32 151h340v23H32zm346-46h52l29 38v31h-81z" fill="#60858a"/>
+<path d="M390 115h34l19 25h-53z" fill="#cbf2e8"/>
+<g stroke="#0c2936" stroke-width="5" fill="#98b4b8"><circle cx="67" cy="174" r="15"/><circle cx="103" cy="174" r="15"/><circle cx="338" cy="174" r="15"/><circle cx="423" cy="174" r="15"/></g>
+<g transform="translate(32,83)"><rect width="61" height="57" rx="5" fill="#86e4c1"/><path d="M24 0h13v17l-6-4-7 4Z" fill="#103b3f" opacity=".36"/><text x="30" y="45" text-anchor="middle" font-size="23" fill="#102e39" font-weight="700">25</text></g><g transform="translate(102,83)"><rect width="61" height="57" rx="5" fill="#86e4c1"/><path d="M24 0h13v17l-6-4-7 4Z" fill="#103b3f" opacity=".36"/><text x="30" y="45" text-anchor="middle" font-size="23" fill="#102e39" font-weight="700">25</text></g><g transform="translate(172,83)"><rect width="61" height="57" rx="5" fill="#86e4c1"/><path d="M24 0h13v17l-6-4-7 4Z" fill="#103b3f" opacity=".36"/><text x="30" y="45" text-anchor="middle" font-size="23" fill="#102e39" font-weight="700">25</text></g><g transform="translate(242,83)"><rect width="61" height="57" rx="5" fill="#86e4c1"/><path d="M24 0h13v17l-6-4-7 4Z" fill="#103b3f" opacity=".36"/><text x="30" y="45" text-anchor="middle" font-size="23" fill="#102e39" font-weight="700">25</text></g><g transform="translate(312,83)"><rect width="61" height="57" rx="5" fill="#ffce79"/><path d="M24 0h13v17l-6-4-7 4Z" fill="#103b3f" opacity=".36"/><text x="30" y="45" text-anchor="middle" font-size="23" fill="#102e39" font-weight="700">25</text></g>
+<g fill="none" stroke-width="2"><path d="M33 201v10h270v-10" stroke="#86e4c1"/><path d="M313 201v10h58v-10" stroke="#ffce79"/></g>
+<g font-size="21" font-weight="600"><text x="168" y="242" text-anchor="middle" fill="#86e4c1">100 included</text><text x="342" y="242" text-anchor="middle" fill="#ffce79">25 extra</text></g>
+<text x="32" y="298" font-size="23" fill="white">25 extra cartons × $3 = <tspan font-weight="700" fill="#86e4c1">$75</tspan></text>
+<path d="M478 30v270" stroke="#44616a"/>
+<g font-size="21" fill="#d4e5e6"><text x="504" y="105">Billed</text><text x="504" y="152">Agreed</text></g>
+<g font-size="28" fill="white" text-anchor="end" font-weight="600"><text x="765" y="106">$375</text><text x="765" y="154">$75</text></g>
+<path d="M504 184h261" stroke="#44616a"/><text x="504" y="225" font-size="21" fill="#86e4c1">Ask them to remove</text><text x="502" y="293" font-size="60" fill="#86e4c1" font-weight="700">$300</text>
+</svg>

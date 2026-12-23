@@ -1,8 +1,13 @@
-[← Payment test](../README.md)
+[← All payment checks](../README.md) · [Test results](../README.md#how-did-verify-do)
 
 # Invoice funding
 
-**Clear** the specific check, **request a fix** for a proven error or **review** missing evidence. Make your decision before revealing the answer.
+Choose a case. Check the pages and decide whether to clear the bill, ask a question or request a correction.
+
+- [Received, still awaiting approval](https://n7ai.github.io/verify-payment-checks/#V04) — Does the receiving stamp support funding today?
+- [A gate stamp only](https://n7ai.github.io/verify-payment-checks/#V20) — Did the warehouse accept the goods?
+- [Two possible due dates](https://n7ai.github.io/verify-payment-checks/#V21) — Which date belongs in the funding calculation?
+- [A credit after acceptance](https://n7ai.github.io/verify-payment-checks/#V22) — Is the full amount still outstanding?
 
 ## V04 · Received, still awaiting approval
 
@@ -27,6 +32,8 @@ Does the receiving stamp support funding today?
 
 <details>
 <summary>Compare your answer</summary>
+
+**Worked example**
 
 **Review** · The receipt confirms delivery. Two approvals remain open, and the payment dates conflict.
 
@@ -58,9 +65,13 @@ Did the warehouse accept the goods?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Review** · A vehicle entering the site does not establish buyer acceptance.
 
 Obtain the warehouse receipt or direct buyer confirmation.
+
+**✓ Verify v2 matched this decision.**
 
 </details>
 
@@ -88,9 +99,13 @@ Which date belongs in the funding calculation?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Review** · The dates use different starting points as well as different periods.
 
 Get the agreed basis in writing before pricing the funding.
+
+**Verify v2 · Flagged an error** — Verify flagged the two due dates as an error. The answer key asks a reviewer to confirm the agreed terms.
 
 </details>
 
@@ -118,9 +133,13 @@ Is the full amount still outstanding?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Request a fix** · After the credit, the invoice balance is ₹4,25,000. Funding limits require their own checks.
 
 Update the outstanding balance before assessment.
+
+**✓ Verify v2 matched this decision.**
 
 </details>
 

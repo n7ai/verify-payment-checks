@@ -11,17 +11,11 @@
 !/practice.csv
 !/README.md
 !/signed-bill.png
-!/.nojekyll
 !/library/delivery.md
-!/.nojekyll
 !/library/freight.md
-!/.nojekyll
 !/library/invoice-funding.md
-!/.nojekyll
 !/library/manufacturing.md
-!/.nojekyll
 !/library/supplier-bills.md
-!/.nojekyll
 !/library/trade-payments.md
 !/documents/V01.pdf
 !/documents/V01-0.webp
@@ -143,3 +137,4 @@
 !/documents/V30-1.webp
 !/documents/V30-2.webp
 !/documents/brief-0.webp
+!/library/freight-rule.svg

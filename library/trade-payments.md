@@ -1,8 +1,13 @@
-[← Payment test](../README.md)
+[← All payment checks](../README.md) · [Test results](../README.md#how-did-verify-do)
 
 # Trade payments
 
-**Clear** the specific check, **request a fix** for a proven error or **review** missing evidence. Make your decision before revealing the answer.
+Choose a case. Check the pages and decide whether to clear the bill, ask a question or request a correction.
+
+- [A changed bank and two totals](https://n7ai.github.io/verify-payment-checks/#V27) — Would treasury release the transfer?
+- [Insurance below the agreed cover](https://n7ai.github.io/verify-payment-checks/#V28) — Does the certificate meet this contract?
+- [An advance counted twice](https://n7ai.github.io/verify-payment-checks/#V29) — What remains to send?
+- [A fee outside the order](https://n7ai.github.io/verify-payment-checks/#V30) — Do the complete papers support the full request?
 
 ## V27 · A changed bank and two totals
 
@@ -28,9 +33,13 @@ Would treasury release the transfer?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Review** · The two totals differ by $500. Resolving that difference alone leaves the changed bank unverified.
 
 Pause the transfer. Confirm the bank change through a known contact and request a corrected form.
+
+**Verify v2 · Flagged an error** — Verify flagged the $500 difference and the change of bank details. The answer key calls for review before any transfer.
 
 </details>
 
@@ -58,9 +67,13 @@ Does the certificate meet this contract?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Request a fix** · The agreed cover is $99,000. The certificate is $4,000 short. That gap is not a cash loss.
 
 Request a corrected certificate.
+
+**✓ Verify v2 matched this decision.**
 
 </details>
 
@@ -88,9 +101,13 @@ What remains to send?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Request a fix** · The remaining payment is $30,000.
 
 Reduce the request by $6,000 and attach the advance record.
+
+**✓ Verify v2 matched this decision.**
 
 </details>
 
@@ -118,9 +135,13 @@ Do the complete papers support the full request?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Review** · The order supports the goods. The extra fee has no supporting approval.
 
 Request the amendment or a corrected invoice before release.
+
+**Verify v2 · Flagged an error** — Verify flagged the $900 fee as an error. The answer key asks for written approval before deciding whether the charge is valid.
 
 </details>
 

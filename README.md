@@ -1,76 +1,91 @@
-[![Two documents with different prices. Choose a payment decision.](cover.png)](https://n7ai.github.io/verify-payment-checks/)
+[![Would you pay this bill? The order says ₹60,000 for setup. The bill says ₹75,000.](cover.png)](https://n7ai.github.io/verify-payment-checks/#V01)
 
-# Would you pay this bill?
+# Verify by Number7 AI · Check the bill before you pay
 
-**Verify by Number7 AI** helps finance teams decide which bills to question, which document supports the decision and what to ask for next.
+The work was signed off. The bill was still **₹35,400 too high**. Verify checks the bill against the order and supporting documents, shows where the figures differ and tells your team what to ask the supplier.
 
-**[Explore the interactive benchmark →](https://n7ai.github.io/verify-payment-checks/)** · [Supplier bills](library/supplier-bills.md) · [One-page brief](buyer-brief.pdf) · [Evidence and limits](evidence.md)
+**[Check the signed bill →](https://n7ai.github.io/verify-payment-checks/#V01)** · [Browse 30 examples](https://n7ai.github.io/verify-payment-checks/) · [See the test results](#how-did-verify-do)
 
-## 30 decisions across six teams
+## Would the right bills go through?
 
-Six worked examples and 24 fictional tests. **Verify found all nine corrections** and held all ten cases needing review. Of five expected clearances, two passed, two went to review and one timed out. [See how we scored the 24 tests](evidence.md).
+**Verify flagged all 19 cases that needed attention and cleared 4 of 5 correct bills** in our latest test of 24 sample cases across 71 pages.
 
-| Choose your team | Cases | First question |
-|---|---:|---|
-| [Supplier bills](library/supplier-bills.md) | 7 | The buyer signed off on the work. Would you release the full payment? |
-| [Delivery](library/delivery.md) | 6 | Should collections dispute a shortage of three boxes? |
-| [Freight](library/freight.md) | 5 | What amount should the carrier pay for lost weight? |
-| [Invoice funding](library/invoice-funding.md) | 4 | Does the receiving stamp support funding today? |
-| [Manufacturing](library/manufacturing.md) | 4 | Can purchasing close the receipt? |
-| [Trade payments](library/trade-payments.md) | 4 | Would treasury release the transfer? |
+| What a finance team needs to know | Verify v2 |
+|:---|:---|
+| Did it catch the billing errors? | **9 of 9** flagged. |
+| Did it stop when a person needed to decide? | **10 of 10** held for attention. |
+| Did it create extra work? | **1 extra hold**. Verify asked for a signed return slip even though the quantities matched. |
 
-**Test your process.** [Download the practice cases](practice.csv) and record your decisions before opening the [expected answers](expected.csv). Compare what you would clear, correct or send for review. Check the amount and supporting evidence too. [Browse the documents online](https://n7ai.github.io/verify-payment-checks/) or download the repository and open `index.html` offline.
+**23 of 24 decisions (95.8%)** matched the answer key on whether to clear or hold. The library also includes six worked examples outside this score.
 
-## One bill, two separate errors
+## Where did the extra ₹35,400 come from?
 
-The work is complete. The supplier sends a bill for **₹10,05,360**. The purchase order and signed certificate are both there. Would you release payment?
+The supplier charged **₹10,05,360**. The signed certificate confirms the work was done. Two other pages tell you what it should cost.
 
-**[Open the three pages](https://number7ai.com/cases/04_accounts_payable/Meridian_IT_INV-30815.pdf)** · [Get the one-page brief](buyer-brief.pdf)
+| What the documents show | Extra charge |
+|:---|---:|
+| Page 1 shows ₹8,52,000. The lines add up to ₹8,37,000. | ₹15,000 |
+| Page 2 sets the fee at ₹60,000. The bill says ₹75,000. | ₹15,000 |
+| Tax at 18% on the extra ₹30,000 | ₹5,400 |
+| **Total to take off the bill** | **₹35,400** |
 
-<details>
-<summary><b>Check your answer</b></summary>
+**What to ask the supplier** — “Please correct the setup fee, add the lines again and send a revised bill for ₹9,69,960.”
 
-Page 3 confirms the work. Page 1 shows a subtotal of ₹8,52,000, but its lines add up to ₹8,37,000. That still includes a ₹75,000 setup fee. Page 2 authorises only ₹60,000.
+[See all three pages](documents/V01.pdf) · [Get the one-page summary](buyer-brief.pdf)
 
-Two separate ₹15,000 errors add ₹30,000 before tax. With 18% tax, ask the supplier to reduce the bill by **₹35,400** and resend it for **₹9,69,960**.
+## Which payment are you checking?
 
-[![Two billing errors and the correction to request](signed-bill.png)](buyer-brief.pdf)
+Choose a question to open the paperwork. Each example shows what Verify found and what your team can do next.
 
-</details>
+| Open an example | What Verify found |
+|:---|:---|
+| [Can a correct total hide errors?](https://n7ai.github.io/verify-payment-checks/#V07) | One item cost **$60 too much**, another **$60 too little**. |
+| [Were all 80 units received?](https://n7ai.github.io/verify-payment-checks/#V15) | A receipt appeared twice. It proved delivery of **40 units**. |
+| [Can we deduct the weight loss?](https://n7ai.github.io/verify-payment-checks/#V03) | **796.8 kg** over the limit. The contract gave no price per kg. |
+| [How much is still owed?](https://n7ai.github.io/verify-payment-checks/#V22) | A **₹25,000** credit cut the balance to **₹4,25,000**. |
+| [Did the factory get the full load?](https://n7ai.github.io/verify-payment-checks/#V26) | It accepted **300 kg less** than billed. That’s **₹12,000** before tax. |
+| [Did we pay an advance?](https://n7ai.github.io/verify-payment-checks/#V29) | The buyer already paid **$6,000**. Only **$30,000** was left. |
 
-## Three more decisions for your team
+**Explore all 30 cases by team**
 
-Try the documents before you open the answers. For each one, name the page that changes your decision and the next person you’d call.
+[Supplier bills (7)](library/supplier-bills.md) · [Deliveries (6)](library/delivery.md) · [Freight (5)](library/freight.md) · [Invoice funding (4)](library/invoice-funding.md) · [Factory purchases (4)](library/manufacturing.md) · [Overseas payments (4)](library/trade-payments.md)
 
-| Your team | Question | Evidence |
-|---|---|---|
-| Collections | The buyer kept 82 of 85 boxes. Should you dispute the difference? | [Delivery papers](https://number7ai.com/cases/01_pod_three_way/Kaveri_Consumer_INV-84219.pdf) |
-| Freight | The truck arrived 940 kg lighter. How much can you deduct? | [Weight slips](https://number7ai.com/cases/03_weighbridge_freight/Deccan_Aggregates_WB-77412.pdf) |
-| Invoice finance | The buyer signed for the goods. Can you release funds? | [Acceptance and terms](https://number7ai.com/cases/02_supply_chain_finance/Vanguard_Auto_INV-10942.pdf) |
+## Give Verify a rule in plain English
 
-<details>
-<summary><b>Compare the decisions</b></summary>
+“The first 100 cartons are included in the price. Pay $3 for each extra carton.”
 
-**Collections** · The receiving note on page 1 and the transport receipt on page 2 agree. Three leaking boxes went back. If the buyer recorded 82, check the ₹12,744 credit before raising a shortage claim.
+[![Of 125 cartons, 100 were included. Only 25 cost extra. The carrier charged $375 instead of $75. Ask for a $300 correction.](library/freight-rule.svg)](https://n7ai.github.io/verify-payment-checks/#V17)
 
-**Freight** · Pages 1–3 show 28,640 kg shipped and an allowance of 0.5%. That leaves 796.8 kg over the limit. Ask for the rate and which kilos it covers before proposing a deduction.
+[Check the agreement, dispatch record and bill →](https://n7ai.github.io/verify-payment-checks/#V17)
 
-**Invoice finance** · Page 2 shows the quality check is pending. Page 3 requires written permission to transfer the invoice. Request both approvals and reconcile the payment dates before proceeding.
+## How did Verify do?
 
-</details>
+A team deciding whether to pay needs to know two things. Can the bill go through? If it needs attention, is there a proven error or an open question?
 
-These four recreated examples show what [Verify by Number7 AI](https://number7ai.com/) gives a reviewer — the difference, the page behind it and a next step. Your team makes the decision.
+| Decision | Latest sample run |
+|:---|:---|
+| Clear or hold | **23 of 24** matched. [One returned carton](https://n7ai.github.io/verify-payment-checks/#V11) led to an extra hold. |
+| Clear, request a correction or ask for review | **18 of 24** matched exactly. In five cases Verify flagged an error where the key called for review. |
 
-## Can it also leave a correct bill alone?
+For example, [a second scan of the same receipt](https://n7ai.github.io/verify-payment-checks/#V15) accounted for only 40 of 80 billed units. Both decisions held the payment. The buyer still needed proof of the other 40.
 
-The two price-change cases in this library come from a separate test. Across **eight fictional bills**, we wrote down the expected answers first. Verify flagged the six pricing errors and cleared both correct bills. Five bills were too high by a combined **$808.40**. On the sixth, two wrong prices cancelled out. The total was right.
+We tested the same 24 sample PDFs against a fixed answer key. Instructions differed between runs. Results on your own bills may vary.
 
-Those are test amounts. This small exercise measures neither customer savings nor accuracy on other bills. [Compare the two look-alike bills and read the method](https://number7ai.com/research/how-to-evaluate-ai-invoice-checks/).
+[How we scored the tests](evidence.md) · [Try the questions](practice.csv) · [Compare your answers](expected.csv)
 
-## Try it on bills you’ve already settled
+## More results
 
-Pick a mix of bills you paid and bills you questioned. Keep your decisions to yourself until you’ve seen the results. Start by checking every bill Verify cleared.
+| Test | What happened |
+|:---|:---|
+| [Eight price checks](https://number7ai.com/research/how-to-evaluate-ai-invoice-checks/) | Verify flagged six incorrect bills and cleared two correct ones. Five were **$808.40** too high in total. On the sixth, two errors cancelled out. |
+| [Four timed examples](evidence.md) | **68–92 seconds** per case across 12 pages. Timing depends on the documents. |
 
-**[Book a 30-minute call](https://number7ai.com/48-hour-ugly-packet-test/)** · Up to 10 bills checked free · Results within 48 business hours after we receive the agreed documents and rates · NDA on request.
+These tests overlap with the library. We count each set separately. [Read the earlier study on review workload](evidence.md#review-workload).
 
-Please keep business documents out of GitHub. Agree on a private way to share examples during the call.
+## Try it on bills you’ve already paid
+
+**[Book a 30-minute call →](https://number7ai.com/48-hour-ugly-packet-test/)**
+
+We’ll check up to **10 bills free** and share the results within **48 business hours** of receiving the agreed documents and rates. We can sign a confidentiality agreement first.
+
+Please keep customer documents off GitHub. We’ll agree on a private way to share them during the call.

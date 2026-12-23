@@ -1,8 +1,13 @@
-[← Payment test](../README.md)
+[← All payment checks](../README.md) · [Test results](../README.md#how-did-verify-do)
 
 # Manufacturing
 
-**Clear** the specific check, **request a fix** for a proven error or **review** missing evidence. Make your decision before revealing the answer.
+Choose a case. Check the pages and decide whether to clear the bill, ask a question or request a correction.
+
+- [Material in quarantine](https://n7ai.github.io/verify-payment-checks/#V23) — Can purchasing close the receipt?
+- [Moisture above specification](https://n7ai.github.io/verify-payment-checks/#V24) — Can you price the quality adjustment?
+- [Pieces on a weight order](https://n7ai.github.io/verify-payment-checks/#V25) — Do 400 pieces satisfy a 2,000 kg order?
+- [Partial receipt at stores](https://n7ai.github.io/verify-payment-checks/#V26) — How much can stores support?
 
 ## V23 · Material in quarantine
 
@@ -28,9 +33,13 @@ Can purchasing close the receipt?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Review** · Physical receipt alone does not establish acceptance or a final price.
 
 Ask quality and purchasing for the disposition and any agreed rebate.
+
+**✓ Verify v2 matched this decision.**
 
 </details>
 
@@ -58,9 +67,13 @@ Can you price the quality adjustment?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Review** · The excess is 1.5 percentage points. That does not establish a 1.5% deduction.
 
 Get the rebate schedule and confirm the sample belongs to this batch.
+
+**Verify v2 · Flagged an error** — Verify flagged the moisture difference as an error. The higher reading is clear, but the price adjustment still needs agreement.
 
 </details>
 
@@ -88,9 +101,13 @@ Do 400 pieces satisfy a 2,000 kg order?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Review** · A five-kilo average would fit, but there is no proof of that weight.
 
 Request a verified weight before clearing the quantity.
+
+**✓ Verify v2 matched this decision.**
 
 </details>
 
@@ -118,9 +135,13 @@ How much can stores support?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Request a fix** · The 300 kg difference is ₹12,000 before tax.
 
 Reconcile the short receipt and request a correction.
+
+**✓ Verify v2 matched this decision.**
 
 </details>
 

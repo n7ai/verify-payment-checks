@@ -1,8 +1,15 @@
-[← Payment test](../README.md)
+[← All payment checks](../README.md) · [Test results](../README.md#how-did-verify-do)
 
 # Delivery
 
-**Clear** the specific check, **request a fix** for a proven error or **review** missing evidence. Make your decision before revealing the answer.
+Choose a case. Check the pages and decide whether to clear the bill, ask a question or request a correction.
+
+- [Three boxes went back](https://n7ai.github.io/verify-payment-checks/#V02) — Should collections dispute a shortage of three boxes?
+- [Cartons versus pieces](https://n7ai.github.io/verify-payment-checks/#V11) — Is a receipt for 228 pieces short by 12 cartons?
+- [Two invoices in a shuffled scan](https://n7ai.github.io/verify-payment-checks/#V12) — Which invoice has the shortage?
+- [A return awaiting inspection](https://n7ai.github.io/verify-payment-checks/#V13) — Is the return value final?
+- [The receipt arrived later](https://n7ai.github.io/verify-payment-checks/#V14) — Can a later receipt close the missing proof?
+- [Two copies of one receipt](https://n7ai.github.io/verify-payment-checks/#V15) — Did the buyer accept 80 units?
 
 ## V02 · Three boxes went back
 
@@ -27,6 +34,8 @@ Should collections dispute a shortage of three boxes?
 
 <details>
 <summary>Compare your answer</summary>
+
+**Worked example**
 
 **Review** · The two records agree on 82 accepted. If the buyer recorded 82, there is no shortage to dispute. The return is worth ₹12,744 including tax.
 
@@ -58,9 +67,13 @@ Is a receipt for 228 pieces short by 12 cartons?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Clear** · 228 pieces are 19 cartons. One returned carton explains the other 12 pieces.
 
 Match the quantity and check the return credit separately.
+
+**Verify v2 · Asked for review** — The 228 accepted pieces and 12 returned pieces account for all 240. Verify still asked for the signed return slip.
 
 </details>
 
@@ -90,9 +103,13 @@ Which invoice has the shortage?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Request a fix** · Invoice A matches its own receipt. Invoice B is six units above delivery. Page order would pair the wrong records.
 
 Ask about six units on B only.
+
+**✓ Verify v2 matched this decision.**
 
 </details>
 
@@ -120,9 +137,13 @@ Is the return value final?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Review** · Pickup does not establish the number eligible for credit.
 
 Ask the quality team for the settled quantity.
+
+**✓ Verify v2 matched this decision.**
 
 </details>
 
@@ -150,9 +171,13 @@ Can a later receipt close the missing proof?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Clear** · The later receipt resolves this delivery question. It belongs to the original bill.
 
 Attach the receipt to A and avoid creating a second bill.
+
+**✓ Verify v2 matched this decision.**
 
 </details>
 
@@ -180,9 +205,13 @@ Did the buyer accept 80 units?
 <details>
 <summary>Compare your answer</summary>
 
+**Expected decision**
+
 **Review** · Only 40 distinct units are evidenced. The second scan adds no new receipt.
 
 Request the second delivery record before settling the other 40.
+
+**Verify v2 · Flagged an error** — Verify counted one receipt for 40 units and flagged the other 40 as an error. A second receipt could resolve the question.
 
 </details>
 
