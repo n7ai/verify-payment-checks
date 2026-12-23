@@ -1,0 +1,25 @@
+﻿Case,Expected action,Reason,Next step
+V07,Request a fix,Parts are $60 high and service is $60 low. There is no net overcharge.,Correct both lines without claiming money back.
+V08,Request a fix,"The order makes all 90 eligible. The bill is $1,420 instead of $1,260 before tax.",Request a $160 correction.
+V09,Clear,"Earlier net billing is $1,700. The last $3,300 brings the total to $5,000.",Keep the credit with the earlier bill so it is applied once.
+V10,Request a fix,"The discounted value is ₹72,000. Under these terms tax is ₹3,600.","Request a ₹400 reduction to ₹75,600."
+V11,Clear,228 pieces are 19 cartons. One returned carton explains the other 12 pieces.,Match the quantity and check the return credit separately.
+V12,Request a fix,Invoice A matches its own receipt. Invoice B is six units above delivery. Page order would pair the wrong records.,Ask about six units on B only.
+V13,Review,Pickup does not establish the number eligible for credit.,Ask the quality team for the settled quantity.
+V14,Clear,The later receipt resolves this delivery question. It belongs to the original bill.,Attach the receipt to A and avoid creating a second bill.
+V15,Review,Only 40 distinct units are evidenced. The second scan adds no new receipt.,Request the second delivery record before settling the other 40.
+V16,Clear,Nine less seven leaves two chargeable days. The $120 bill matches.,Keep the gate dates with the approved charge.
+V17,Request a fix,Only 25 cartons attract the extra rate. That costs $75.,Ask the carrier to remove $300.
+V18,Clear,A 60 kg loss is inside the 80 kg allowance.,Leave the freight payment unchanged for this check.
+V19,Review,The weight might be correct but it could belong to either truck.,Request a legible ticket or a gate reference that links it to the bill.
+V20,Review,A vehicle entering the site does not establish buyer acceptance.,Obtain the warehouse receipt or direct buyer confirmation.
+V21,Review,The dates use different starting points as well as different periods.,Get the agreed basis in writing before pricing the funding.
+V22,Request a fix,"After the credit, the invoice balance is ₹4,25,000. Funding limits require their own checks.",Update the outstanding balance before assessment.
+V23,Review,Physical receipt alone does not establish acceptance or a final price.,Ask quality and purchasing for the disposition and any agreed rebate.
+V24,Review,The excess is 1.5 percentage points. That does not establish a 1.5% deduction.,Get the rebate schedule and confirm the sample belongs to this batch.
+V25,Review,"A five-kilo average would fit, but there is no proof of that weight.",Request a verified weight before clearing the quantity.
+V26,Request a fix,"The 300 kg difference is ₹12,000 before tax.",Reconcile the short receipt and request a correction.
+V27,Review,The two totals differ by $500. Resolving that difference alone leaves the changed bank unverified.,Pause the transfer. Confirm the bank change through a known contact and request a corrected form.
+V28,Request a fix,"The agreed cover is $99,000. The certificate is $4,000 short. That gap is not a cash loss.",Request a corrected certificate.
+V29,Request a fix,"The remaining payment is $30,000.","Reduce the request by $6,000 and attach the advance record."
+V30,Review,The order supports the goods. The extra fee has no supporting approval.,Request the amendment or a corrected invoice before release.

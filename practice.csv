@@ -1,0 +1,25 @@
+﻿Case,Team,Decision,Evidence A,Evidence B,Evidence C
+V07,Supplier bills,Can the team accept a matching total?,Order - Parts $480. Service $320.,Bill - Parts $540. Service $260.,Total - Both documents show $800 before tax.
+V08,Supplier bills,Which items qualify for the lower price?,"Order - At 80 units or more, all units cost $14. Otherwise $16.",Receipt - 90 accepted.,Bill - 80 at $16 plus 10 at $14.
+V09,Supplier bills,How much of this order is left to bill?,"Order - $5,000 total.","History - $2,000 billed earlier. A $300 credit reversed part of that bill.","Final bill - $3,300 requested."
+V10,Supplier bills,Is the tax based on the agreed amount?,Terms - Apply the 10% discount first. Then add 5% tax.,"Order - ₹80,000 before discount.","Invoice - Discount ₹8,000. Tax ₹4,000."
+V11,Delivery,Is a receipt for 228 pieces short by 12 cartons?,"Order - 20 cartons, 12 pieces each.",Receipt - 228 accepted pieces.,Returns - One carton rejected as damaged.
+V12,Delivery,Which invoice has the shortage?,Page 1 - Receipt B shows 44 units. Receipt A on page 4 shows 30.,Page 2 - Invoice A lists 30 units.,Page 3 - Invoice B lists 50 units.
+V13,Delivery,Is the return value final?,Return request - 18 units claimed.,Warehouse - 18 units collected for inspection.,Inspection - Outcome blank. Credit depends on accepted defects.
+V14,Delivery,Can a later receipt close the missing proof?,Monday - Bill A lists 32 units. Receipt missing.,Friday - Buyer receipt identifies bill A and confirms 32 units.,"Order - Same buyer, location and item."
+V15,Delivery,Did the buyer accept 80 units?,Invoice - 80 units at ₹100 each.,First scan - Receipt 17 for 40 units.,"Second scan - The same receipt 17 appears again, rotated."
+V16,Freight,Are two days of charges justified?,Container record - Nine days in use.,Contract - Seven days free. $60 per additional day.,Invoice - Two days billed at $60 each.
+V17,Freight,Can the carrier charge for every carton?,Rate card - First 100 cartons included. $3 each above 100.,Dispatch - 125 cartons shipped.,Invoice - Additional freight $375.
+V18,Freight,Should the buyer deduct anything?,"Dispatch - 20,000 kg.","Arrival - 19,940 kg.",Contract - No deduction up to 0.4% of dispatch weight.
+V19,Freight,Can you tie the slip to this bill?,Bill - Truck 41 delivered steel.,Weight slip - Net weight readable. Vehicle and invoice references faded.,Gate book - Two trucks delivered steel that day.
+V20,Invoice funding,Did the warehouse accept the goods?,Invoice - Supplier requests funding after acceptance.,Stamp - Vehicle entered at 09:15.,Warehouse receipt - Receiver signature and count blank.
+V21,Invoice funding,Which date belongs in the funding calculation?,Order - 60 days from delivery.,Invoice - 30 days from invoice date.,Amendment - No signed change supplied.
+V22,Invoice funding,Is the full amount still outstanding?,"Invoice - ₹4,50,000 accepted.","Buyer statement - ₹25,000 credit applied to this invoice.","Funding request - ₹4,50,000 outstanding."
+V23,Manufacturing,Can purchasing close the receipt?,"Order - Five tonnes, subject to inspection.",Stores - Five tonnes received and held separately.,Quality note - Possible return or price reduction. No final decision.
+V24,Manufacturing,Can you price the quality adjustment?,Contract - Maximum moisture 9%. A rebate requires an agreed schedule.,Lab - Moisture 10.5%.,Invoice - Full price. No rebate schedule attached.
+V25,Manufacturing,"Do 400 pieces satisfy a 2,000 kg order?","Order - 2,000 kg of forgings.",Delivery slip - 400 pieces received.,Specification - No agreed unit weight or scale ticket supplied.
+V26,Manufacturing,How much can stores support?,"Invoice - 12,500 kg at ₹40 per kg.","Stores record - 12,200 kg accepted.",Contract - Pay only for accepted weight. No tolerance.
+V27,Trade payments,Would treasury release the transfer?,Approved instruction - Existing supplier payment account on file.,New request - Different bank details. No separate confirmation.,"Payment form - $18,400 in figures. Eighteen thousand nine hundred dollars in words."
+V28,Trade payments,Does the certificate meet this contract?,Contract - Insurance must cover 110% of shipment value.,"Shipment - Value $90,000.","Certificate - Cover $95,000."
+V29,Trade payments,What remains to send?,"Invoice - $36,000.","Payment record - $6,000 advance already applied.","Transfer request - $36,000 again."
+V30,Trade payments,Do the complete papers support the full request?,"Order - Goods $24,000 with freight included.",Invoice - Adds a $900 handling fee.,Approval record - No approval for the extra fee.
