@@ -71,7 +71,7 @@ For example, [a second scan of the same receipt](https://n7ai.github.io/verify-p
 
 We tested the same 24 sample PDFs against a fixed answer key. Instructions differed between runs. Results on your own bills may vary.
 
-[How we scored the tests](evidence.md) · [Try the questions](practice.csv) · [Compare your answers](expected.csv)
+[How we scored the tests](evidence.md) · [Try the questions](practice.csv) · [Compare your answers](expected.csv) · [Browse all 24 answers on Hugging Face](https://huggingface.co/datasets/Number7AI/verify-payment-checks)
 
 ## More results
 
