@@ -5,7 +5,7 @@
 Choose a case. Check the pages and decide whether to clear the bill, ask a question or request a correction.
 
 - [Three boxes went back](https://n7ai.github.io/verify-payment-checks/#V02) — Should collections dispute a shortage of three boxes?
-- [Cartons versus pieces](https://n7ai.github.io/verify-payment-checks/#V11) — Is a receipt for 228 pieces short by 12 cartons?
+- [Cartons versus pieces](https://n7ai.github.io/verify-payment-checks/#V11) — Do 228 accepted pieces and one returned carton account for all 240 pieces?
 - [Two invoices in a shuffled scan](https://n7ai.github.io/verify-payment-checks/#V12) — Which invoice has the shortage?
 - [A return awaiting inspection](https://n7ai.github.io/verify-payment-checks/#V13) — Is the return value final?
 - [The receipt arrived later](https://n7ai.github.io/verify-payment-checks/#V14) — Can a later receipt close the missing proof?
@@ -58,7 +58,7 @@ Check whether the supplier issued the credit before adjusting the balance.
 
 </details>
 
-Is a receipt for 228 pieces short by 12 cartons?
+Do 228 accepted pieces and one returned carton account for all 240 pieces?
 
 - **Order** — 20 cartons, 12 pieces each.
 - **Receipt** — 228 accepted pieces.

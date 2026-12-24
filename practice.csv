@@ -3,7 +3,7 @@ V07,Supplier bills,Can the team accept a matching total?,Order - Parts $480. Ser
 V08,Supplier bills,Which items qualify for the lower price?,"Order - At 80 units or more, all units cost $14. Otherwise $16.",Receipt - 90 accepted.,Bill - 80 at $16 plus 10 at $14.
 V09,Supplier bills,How much of this order is left to bill?,"Order - $5,000 total.","History - $2,000 billed earlier. A $300 credit reversed part of that bill.","Final bill - $3,300 requested."
 V10,Supplier bills,Is the tax based on the agreed amount?,Terms - Apply the 10% discount first. Then add 5% tax.,"Order - ₹80,000 before discount.","Invoice - Discount ₹8,000. Tax ₹4,000."
-V11,Delivery,Is a receipt for 228 pieces short by 12 cartons?,"Order - 20 cartons, 12 pieces each.",Receipt - 228 accepted pieces.,Returns - One carton rejected as damaged.
+V11,Delivery,Do 228 accepted pieces and one returned carton account for all 240 pieces?,"Order - 20 cartons, 12 pieces each.",Receipt - 228 accepted pieces.,Returns - One carton rejected as damaged.
 V12,Delivery,Which invoice has the shortage?,Page 1 - Receipt B shows 44 units. Receipt A on page 4 shows 30.,Page 2 - Invoice A lists 30 units.,Page 3 - Invoice B lists 50 units.
 V13,Delivery,Is the return value final?,Return request - 18 units claimed.,Warehouse - 18 units collected for inspection.,Inspection - Outcome blank. Credit depends on accepted defects.
 V14,Delivery,Can a later receipt close the missing proof?,Monday - Bill A lists 32 units. Receipt missing.,Friday - Buyer receipt identifies bill A and confirms 32 units.,"Order - Same buyer, location and item."
