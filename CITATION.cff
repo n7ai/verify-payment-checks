@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this benchmark dataset, please cite it using the metadata below."
+title: "Verify Payment Checks Benchmark"
+type: dataset
+authors:
+  - name: "Number7 AI Solutions Private Limited"
+    email: "vishal.rajput@number7ai.com"
+    website: "https://number7ai.com/"
+repository-code: "https://github.com/n7ai/verify-payment-checks"
+url: "https://n7ai.github.io/verify-payment-checks/"
+abstract: "30 fictional B2B invoice, delivery, freight, invoice funding, manufacturing, and trade payment examples (V01–V30), including 24 scored sample cases across 71 pages tested with Verify by Number7 AI."
+keywords:
+  - invoice-verification
+  - accounts-payable
+  - three-way-matching
+  - freight-audit
+  - supply-chain-finance
+  - document-verification
+  - benchmark
+date-released: 2026-12-23
