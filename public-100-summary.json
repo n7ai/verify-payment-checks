@@ -1,29 +1,11 @@
 {
-  "title": "100 Public Government Invoices \u2014 Verified Clerical Errors",
+  "title": "100 Public Government Invoices — Verified Clerical Errors",
   "date": "2026-12-25",
   "source": "Internet Archive public government/FOIA invoice PDFs",
   "privacy_note": "100% public records. Zero customer data.",
   "invoices_audited": 100,
   "total_pages": 246,
   "total_mb": 58.12,
-  "total_cost_usd": 5.26,
-  "runs": {
-    "verify_medium": {
-      "files": 100,
-      "cost_usd": 4.95,
-      "pass": 65,
-      "mismatch": 25,
-      "waiting_doc": 7,
-      "needs_human": 1,
-      "errors": 2
-    },
-    "verify_v2_max_retry_failed_2": {
-      "files": 2,
-      "cost_usd": 0.31,
-      "waiting_doc": 2,
-      "errors": 0
-    }
-  },
   "final_status_counts": {
     "PASS": 65,
     "MISMATCH": 25,
