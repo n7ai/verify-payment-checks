@@ -1,0 +1,4 @@
+system,modality,finished,false_clears,true_clears,clear_or_hold,clear_or_hold_pct,exact_match,exact_match_pct,notes
+Verify Latest v2,pdf,24/24,0/19,4/5,23/24,95.8%,18/24,75.0%,Published run in evidence.md (specialized reference engine)
+Verify Earlier v2,pdf,24/24,0/19,2/5,21/24,87.5%,16/24,66.7%,Published run in evidence.md
+Verify Original,pdf,23/24,0/19,2/5,21/24,87.5%,17/24,70.8%,Published run in evidence.md (1 timeout)
