@@ -71,4 +71,4 @@ The [practice set](practice.csv) contains 24 sample cases. The [answer sheet](ex
 
 ## Review workload
 
-An [earlier comparison](https://number7ai.com/research/130-packet-llm-vs-deterministic-benchmark/) reported 68 referrals for human review with AI alone and 28 with Verify across 130 cases and 740 pages. The original case list still needs checking. These counts cannot tell us how many decisions were right or how much time a team saved.
+An [earlier study](https://number7ai.com/research/130-packet-llm-vs-deterministic-benchmark/) reported 28 referrals for human review by Verify across 130 cases and 740 pages. The original case list still needs checking. These counts cannot tell us how many decisions were right or how much time a team saved.
