@@ -149,3 +149,8 @@
 !/public-100/
 !/public-100/*.webp
 !/public-100/og-cover.png
+!/eval/
+!/eval/README.md
+!/eval/prompt.txt
+!/eval/score.py
+!/eval/leaderboard.csv

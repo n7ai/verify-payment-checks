@@ -87,7 +87,7 @@ These tests overlap with the library. We count each set separately. [Read the ea
 
 Give reviewers [the questions](practice.csv) first. Ask them to clear the payment, request a correction or ask for more evidence. Then open [the answer key](expected.csv). Count exact answers separately from decisions to clear or hold. Both a correction and a review put the payment on hold.
 
-These short exercises leave out page layout and handwriting. The published Verify results came from the PDFs. [Reuse the two tables with attribution](DATA-LICENSE.md) · [Cite the benchmark](CITATION.cff)
+These short exercises leave out page layout and handwriting. The published Verify results came from the PDFs. [Reuse the two tables with attribution](DATA-LICENSE.md) · [Cite the benchmark](CITATION.cff) · [Foundation-model eval harness](eval/README.md)
 
 ## Try it on bills you’ve already paid
 
