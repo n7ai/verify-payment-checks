@@ -325,6 +325,26 @@ dialog button{position:fixed;top:16px;right:20px;background:#fff;color:#102e39;b
   </section>
 
   <section class="limits">
+    <h3>How raw VLM APIs performed on 20 of these PDFs (zero hints)</h3>
+    <p style="color:#314954;margin-bottom:14px">We tested single-shot raw APIs on the 7 verified-error PDFs above, 11 clean multi-page bills, and 2 bonus timesheet slips — with zero hints and no browser agent tools.</p>
+    <div class="tbl-wrap" style="margin-bottom:14px">
+      <table class="sum">
+        <thead><tr><th>System</th><th>Verified Errors (of 7)</th><th>False Alarms (of 11 Clean)</th><th>Failures</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Verify (medium profile)</strong></td><td class="num" style="color:#047857">7 / 7 (100%)</td><td>0 / 11</td><td>0</td></tr>
+          <tr><td>Raw <code>openai/gpt-5.6-terra</code></td><td>5 / 7 (71%)</td><td>0 / 11</td><td>1</td></tr>
+          <tr><td>Raw <code>anthropic/claude-opus-5.6</code></td><td>4 / 7 (57%)</td><td>0 / 11</td><td>0</td></tr>
+          <tr><td>Raw <code>google/gemini-3.8-flash</code></td><td>3 / 7 (43%)</td><td class="num">1 / 11</td><td>0</td></tr>
+          <tr><td>Raw <code>anthropic/claude-sonnet-5.6</code></td><td>3 / 7 (43%)</td><td>0 / 11</td><td>0</td></tr>
+          <tr><td>Raw <code>openai/gpt-5.4</code> (exact hits)</td><td>3 / 7 (43%)</td><td class="num">5 / 11 (45%)</td><td>0</td></tr>
+          <tr><td>Raw <code>google/gemini-4-neon</code> (8K cap)</td><td>3 / 7 (43%)</td><td>0 / 11</td><td class="num">11 / 20</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:14px;color:#48606b">Note: consumer browser chat UIs score higher because they run multi-turn agent loops. <a href="https://number7ai.com/research/raw-vlm-apis-vs-verify-public-foia/?utm_source=verify-public-100&amp;utm_medium=referral">Read the full benchmark &amp; failure logs →</a></p>
+  </section>
+
+  <section class="limits">
     <h3>Limits &amp; raw summary</h3>
     <ul>
       <li><strong>Not a scientific error rate for all government spending:</strong> Public Internet Archive mirrors skew toward MuckRock public-records fee invoices and selected municipal releases.</li>
