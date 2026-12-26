@@ -73,6 +73,26 @@ We tested the same 24 sample PDFs against a fixed answer key. Instructions diffe
 
 [How we scored the tests](evidence.md) · [Try the questions](practice.csv) · [Compare your answers](expected.csv) · [Browse all 24 answers on Hugging Face](https://huggingface.co/datasets/Number7AI/verify-payment-checks)
 
+## Raw VLM APIs vs. Verify · 20 Real Public FOIA Invoices
+
+**Can’t engineers just send invoice PDFs straight to GPT, Claude, or Gemini’s API?** We tested 7 raw single-shot VLM APIs (zero hints, no browser agent tools) on 20 real public FOIA PDFs from our [100-invoice public records audit](https://n7ai.github.io/verify-payment-checks/public-100.html) (`7` verified errors, `11` clean multi-page bills, `2` bonus timesheet slips):
+
+| System | Verified errors caught (of 7) | False alarms (of 11 clean) | Failures | Raw API cost (20 PDFs) |
+|:---|---:|---:|---:|---:|
+| **Verify (medium profile)** | **7 / 7 (100%)** | **0 / 11 (0%)** | **0** | — |
+| Raw `openai/gpt-5.6-terra` | 5 / 7 (71%) | 0 / 11 (0%) | 1 | $0.65 |
+| Raw `anthropic/claude-opus-5.6` | 4 / 7 (57%) | 0 / 11 (0%) | 0 | $0.88 |
+| Raw `qwen/qwen3-vl-235b` | 4 / 7 (57%) | 4 / 11 (36%) | 7 | $0.01 |
+| Raw `google/gemini-3.8-flash` | 3 / 7 (43%) | 1 / 11 (9%) | 0 | $0.30 |
+| Raw `anthropic/claude-sonnet-5.6` | 3 / 7 (43%) | 0 / 11 (0%) | 0 | $0.48 |
+| Raw `openai/gpt-5.4` *(exact hits)* | 3 / 7 (43%) | 5 / 11 (45%) | 0 | $0.30 |
+| Raw `google/gemini-4-neon` *(8K cap)* | 3 / 7 (43%) | 0 / 11 (0%) | 11 | $2.10 |
+
+- Every model caught obvious page-1 math ([E1](https://n7ai.github.io/verify-payment-checks/public-100.html#err1)). They fell apart on cross-page gaps behind *"approved"* stamps ([E3](https://n7ai.github.io/verify-payment-checks/public-100.html#err3)), supporting-log checks ([E4](https://n7ai.github.io/verify-payment-checks/public-100.html#err4)), division typos ([E5](https://n7ai.github.io/verify-payment-checks/public-100.html#err5)), penny drift ([E6](https://n7ai.github.io/verify-payment-checks/public-100.html#err6)), and future-dated labor ([E7](https://n7ai.github.io/verify-payment-checks/public-100.html#err7)).
+- On one clean `$13,257.50` invoice (`6301725`), raw `gemini-3.8-flash` invented a `$508.00` sum gap and raw `gpt-5.4` misread `4 hour` as `1 hour` — **Verify returned `PASS` with `$0.00` discrepancy.**
+
+**[Read the full case-by-case matrix & raw failure logs →](https://number7ai.com/research/raw-vlm-apis-vs-verify-public-foia/)** · **[Inspect all 7 public `archive.org` PDFs →](https://n7ai.github.io/verify-payment-checks/public-100.html)**
+
 ## More results
 
 | Test | What happened |
