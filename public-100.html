@@ -324,6 +324,13 @@ dialog button{position:fixed;top:16px;right:20px;background:#fff;color:#102e39;b
     </ul>
   </section>
 
+  <section class="limits" id="comparison">
+    <h3>What happened when seven AI APIs checked 20 of these invoices?</h3>
+    <p>Verify flagged all 7 featured invoices and none of the 11 bills with no known error. It missed 2 additional timesheet discrepancies. On the same seven invoices, GPT-5.6-terra flagged five and Claude Opus 5.6 flagged four.</p>
+    <div style="overflow-x:auto"><table class="sum"><thead><tr><th scope="col">System</th><th scope="col">Featured (7)</th><th scope="col">Extra flags (2)</th><th scope="col">False alarms</th><th scope="col">No result of 20</th></tr></thead><tbody><tr><td>Verify</td><td>7</td><td>0</td><td>0 of 11</td><td>0</td></tr><tr><td>GPT-5.6-terra</td><td>5</td><td>0</td><td>0 of 11</td><td>1</td></tr><tr><td>Claude Opus 5.6</td><td>4</td><td>0</td><td>0 of 11</td><td>0</td></tr><tr><td>Claude Sonnet 5.6</td><td>3</td><td>0</td><td>0 of 11</td><td>0</td></tr><tr><td>Gemini 3.8 Flash</td><td>3</td><td>0</td><td>1 of 11</td><td>0</td></tr><tr><td>GPT-5.4</td><td>5</td><td>1</td><td>5 of 11</td><td>0</td></tr><tr><td>Qwen3-VL-235B</td><td>4</td><td>2</td><td>4 of 7</td><td>7</td></tr><tr><td>Gemini 4 Neon</td><td>3</td><td>0</td><td>0 of 5</td><td>11</td></tr></tbody></table></div>
+    <p>The first two columns count invoices flagged, even for the wrong reason. The extra files are timesheets 6301746 and 6301749, separate from the two clerical slips above. False alarms count only controls with usable answers. A failed run is never a clean bill. <a href="https://number7ai.com/research/raw-vlm-apis-vs-verify-public-foia/">Compare the answers with the documents</a></p>
+  </section>
+
   <section class="limits">
     <h3>When a warning turns out to be a false alarm</h3>
     <p>On a separate public invoice, the five pages of charges total $13,257.50, matching the bill. The $508 warning was a false alarm and is excluded from the findings above.</p>
