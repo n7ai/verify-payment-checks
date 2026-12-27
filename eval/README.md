@@ -17,3 +17,9 @@ python eval/score.py path/to/predictions.jsonl --verbose
 ```
 
 Count an incorrect clearance separately from a disagreement about why to hold a payment. [See the scoring notes](../evidence.md) and [reuse terms](../DATA-LICENSE.md).
+
+## Compare the three runs
+
+[Download the results](leaderboard.csv). Each run used the same 24 sample cases, including five that should clear. A timeout earns no credit. A request for a correction and a request for review both hold payment, but only the expected action earns an exact match. The instructions varied across runs.
+
+The [20 public invoices](https://number7ai.com/research/raw-vlm-apis-vs-verify-public-foia/) use a separate scoring method. A flag is counted once per invoice. A missing answer counts as a failure, never as a correct clearance. Do not combine these figures with the 24 sample cases.
