@@ -4,7 +4,7 @@
 
 The work was signed off. The bill was still **₹35,400 too high**. Verify checks the bill against the order and supporting documents, shows where the figures differ and tells your team what to ask the supplier.
 
-**[Check the signed bill →](https://n7ai.github.io/verify-payment-checks/#V01)** · [Browse 30 examples](https://n7ai.github.io/verify-payment-checks/) · [See the test results](#how-did-verify-do)
+**[Check the signed bill →](https://n7ai.github.io/verify-payment-checks/#V01)** · [Browse 30 examples](https://n7ai.github.io/verify-payment-checks/) · [See the test results](#how-did-verify-do) · [Free PDF splitter (zero upload)](https://number7ai.com/tools/mixed-invoice-pdf-splitter/)
 
 ## Would the right bills go through?
 
@@ -126,10 +126,12 @@ Give reviewers [the questions](practice.csv) first. Ask them to clear the paymen
 
 These short exercises leave out page layout and handwriting. The published Verify results came from the PDFs. [Reuse the two tables with attribution](DATA-LICENSE.md) · [Cite the benchmark](CITATION.cff) · [Score your answers locally](eval/README.md)
 
-## Try it on bills you’ve already paid
+## Free 10-case check (48 business hours)
 
 **[Book a 30-minute call →](https://number7ai.com/48-hour-ugly-packet-test/)**
 
 We’ll check up to **10 bills free** and share the results within **48 business hours** of receiving the agreed documents and rates. We can sign a confidentiality agreement first.
+
+Need to split, merge or deduplicate a messy multi-invoice PDF locally first? Try our **[free zero-upload Invoice PDF Splitter](https://number7ai.com/tools/mixed-invoice-pdf-splitter/)** — runs 100% in your browser with automatic local OCR.
 
 Please keep customer documents off GitHub. We’ll agree on a private way to share them during the call.
