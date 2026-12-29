@@ -116,6 +116,7 @@ The charges on [this public invoice](https://archive.org/details/6301725-Invoice
 |:---|:---|
 | [Eight price checks](https://number7ai.com/research/how-to-evaluate-ai-invoice-checks/) | Verify flagged six incorrect bills and cleared two correct ones. Five were **$808.40** too high in total. On the sixth, two errors cancelled out. |
 | [100 public government invoices](https://n7ai.github.io/verify-payment-checks/public-100.html) | Audited 100 real FOIA/public invoice PDFs (246 pages) — **7 visually verified clerical errors** with permanent Internet Archive links. |
+| [130 real FMCG & modern-trade shipments (anonymized)](studies/fmcg-modern-trade-pod-audit-130.md) | **56.8%** of dispute value happened **before dispatch** (`11.1%` transit damage, `5.6%` short supply). Only **31.5%** clean auto-close; **5.6×** more verified dispute value vs. legacy OCR. |
 | [Four timed examples](evidence.md) | **68–92 seconds** per case across 12 pages. Timing depends on the documents. |
 
 These tests overlap with the library. We count each set separately. [Read the earlier study on review workload](evidence.md#review-workload).
