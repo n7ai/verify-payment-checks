@@ -4,7 +4,9 @@
 
 The work was signed off. The bill was still **₹35,400 too high**. Verify checks the bill against the order and supporting documents, shows where the figures differ and tells your team what to ask the supplier.
 
-**[Check the signed bill →](https://n7ai.github.io/verify-payment-checks/#V01)** · [Browse 30 examples](https://n7ai.github.io/verify-payment-checks/) · [See the test results](#how-did-verify-do) · [Free PDF splitter (zero upload)](https://number7ai.com/tools/mixed-invoice-pdf-splitter/)
+**[Check the signed bill →](https://n7ai.github.io/verify-payment-checks/#V01)** · [Browse 30 examples](https://n7ai.github.io/verify-payment-checks/) · [Free PDF splitter](https://number7ai.com/tools/mixed-invoice-pdf-splitter/)
+
+**Quick jump:** [Test results](#how-did-verify-do) · [30 examples](#which-payment-are-you-checking) · [Raw AI comparison](#can-a-single-ai-call-check-an-invoice) · [130-shipment study](studies/fmcg-modern-trade-pod-audit-130.md) · [Run your own check](#run-your-own-24-case-check) · [Free 10-case check](#free-10-case-check-48-business-hours)
 
 ## Would the right bills go through?
 
