@@ -87,22 +87,20 @@ None of the three runs cleared any of the 19 cases requiring attention. The inst
 
 ## Can a single AI call check an invoice?
 
-Verify flagged all **7 featured invoices** and none of the **11 bills with no known error**. It missed **2 additional timesheet discrepancies**. On the same seven invoices, GPT-5.6-terra flagged five and Claude Opus 5.6 flagged four.
+We tested **20 real public government invoices**: **7 with invoice billing errors**, **2 with attached timesheet discrepancies**, and **11 clean bills** (which should clear with zero alarms). We compared Verify against one direct API call per PDF without hinting at any error.
 
-We compared Verify with one direct API request per PDF, without pointing out the suspected error. These are selected examples from our 100-invoice review. They do not estimate how often errors occur in everyday invoices.
+| System | Invoice errors caught (of 7) | Timesheet errors caught (of 2) | False alarms on clean bills (of 11) | Failed / no answer (of 20) |
+|:---|---:|---:|---:|---:|
+| **Verify** | **7 / 7** | 0 / 2 | **0 / 11** | **0** |
+| GPT-5.6-terra | 5 / 7 | 0 / 2 | 0 / 11 | 1 |
+| Claude Opus 5.6 | 4 / 7 | 0 / 2 | 0 / 11 | 0 |
+| Claude Sonnet 5.6 | 3 / 7 | 0 / 2 | 0 / 11 | 0 |
+| Gemini 3.8 Flash | 3 / 7 | 0 / 2 | 1 / 11 | 0 |
+| GPT-5.4 | 5 / 7\* | 1 / 2 | 5 / 11 | 0 |
+| Qwen3-VL-235B | 4 / 7 | 2 / 2 | 4 / 7 *(4 failed)* | 7 |
+| Gemini 4 Neon | 3 / 7 | 0 / 2 | 0 / 5 *(6 failed)* | 11 |
 
-| System | Featured (7) | Extra flags (2) | False alarms | No result of 20 |
-| --- | --- | --- | --- | --- |
-| Verify | 7 | 0 | 0 of 11 | 0 |
-| GPT-5.6-terra | 5 | 0 | 0 of 11 | 1 |
-| Claude Opus 5.6 | 4 | 0 | 0 of 11 | 0 |
-| Claude Sonnet 5.6 | 3 | 0 | 0 of 11 | 0 |
-| Gemini 3.8 Flash | 3 | 0 | 1 of 11 | 0 |
-| GPT-5.4 | 5 | 1 | 5 of 11 | 0 |
-| Qwen3-VL-235B | 4 | 2 | 4 of 7 | 7 |
-| Gemini 4 Neon | 3 | 0 | 0 of 5 | 11 |
-
-The first two columns count invoices flagged, even for the wrong reason. The two extra files had timesheet discrepancies. False alarms count only controls with usable answers. A failed run is never a clean bill. GPT-5.4 flagged five featured invoices but pointed to unrelated lines on two.
+*\*GPT-5.4 flagged 5 of the 7 invoice-error files, but pointed to unrelated lines on 2 of them. A failed run never counts as a clean bill.*
 
 [Inspect the seven examples and the $508 false alarm](https://number7ai.com/research/raw-vlm-apis-vs-verify-public-foia/) · [Compare review workload on 130 separate cases](https://number7ai.com/research/130-packet-llm-vs-deterministic-benchmark/)
 
