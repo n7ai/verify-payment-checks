@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>We didn't grade our own homework: 40 invoices across 7 countries · Verify by Number7 AI</title>
+<meta name="description" content="Blind test of Verify Single-Doc on an independent MIT 40-invoice, 7-country accounting benchmark (US, UK, AU, CA, Germany ZUGFeRD, France Factur-X, Japan QIS): 0.00% Gated SFGR and 3/3 hidden XML + duplicate traps.">
+<link rel="canonical" href="https://n7ai.github.io/verify-payment-checks/global-40.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2300755d'/%3E%3Cpath d='M9 9l7 15 7-15' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Verify by Number7 AI">
+<meta property="og:url" content="https://n7ai.github.io/verify-payment-checks/global-40.html">
+<meta property="og:title" content="We didn't grade our own homework: 40 invoices across 7 countries">
+<meta property="og:description" content="0.00% Gated Silent False-Green Rate and 3/3 hidden ZUGFeRD XML + duplicate traps on an independent 7-country MIT invoice benchmark where visual-only LLMs score 0/3.">
+<meta property="og:image" content="https://n7ai.github.io/verify-payment-checks/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="We didn't grade our own homework: 40 invoices across 7 countries">
+<meta name="twitter:description" content="0.00% Gated SFGR and 3/3 hidden ZUGFeRD XML + duplicate traps on an independent 7-country MIT invoice benchmark.">
+<meta name="twitter:image" content="https://n7ai.github.io/verify-payment-checks/cover.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"We didn't grade our own homework: Independent 40-Invoice Audit Across 7 Countries","description":"Blind evaluation of Verify Single-Doc on OneSmallIf's MIT 40-invoice multi-country benchmark (v1.3.0): 0/40 (0.00%) Gated SFGR, 3/3 hidden ZUGFeRD XML and duplicate traps caught, 10/11 native traps blocked, 0 crashes.","datePublished":"2027-01-01","author":{"@type":"Organization","name":"Number7 AI","url":"https://number7ai.com/"},"publisher":{"@type":"Organization","name":"Number7 AI","url":"https://number7ai.com/"},"image":"https://n7ai.github.io/verify-payment-checks/cover.png","mainEntityOfPage":"https://n7ai.github.io/verify-payment-checks/global-40.html"}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#102e39;font:16px/1.58 "Segoe UI",Arial,sans-serif;background:#f7f9f8}
+a{color:#006c58;text-decoration:none;font-weight:650}
+a:hover{text-decoration:underline}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{letter-spacing:-.035em;line-height:1.12}
+small,.tag{font:600 12px/1.4 Consolas,monospace;letter-spacing:.08em;text-transform:uppercase}
+small{color:#00735d}
+.wrap{width:min(1100px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid #d7e2df}
+nav,.row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+nav{height:72px}
+.brand{font-size:20px;font-weight:750;letter-spacing:-.045em;display:flex;align-items:center;gap:10px;color:#102e39}
+.brand b{border-left:1px solid #cad6d7;padding-left:10px;color:#00765c}
+nav a{font-size:15px}
+.green,.white{display:inline-block;padding:11px 18px;background:#00755d;border-radius:8px;color:#fff;font-weight:650}
+.green:hover,.white:hover{text-decoration:none;box-shadow:inset 0 0 0 2px #5be0b1}
+.white{background:#fff;color:#143641}
+.hero{background:radial-gradient(ellipse at 85% 65%,#164f50,transparent 55%),#0c2936;color:#fff;padding:52px 0 46px}
+.hero small{color:#73e8b9}
+.hero small:before{content:'';display:inline-block;background:currentColor;width:22px;height:3px;vertical-align:middle;margin-right:10px}
+.hero h1{font-size:clamp(34px,4.5vw,56px);margin:16px 0 18px;max-width:880px}
+.hero h1 span{color:#7ce9bf}
+.hero p{color:#d4e4e8;font-size:18px;max-width:760px}
+.hero .meta{margin-top:22px;display:flex;flex-wrap:wrap;gap:18px;font-size:14px;color:#a3efd5}
+.hero .meta a{color:#7ce9bf}
+.bar{background:#fff;border-bottom:1px solid #d7e2df}
+.bar .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-block:22px}
+.stat{padding:0 5%;border-left:1px solid #d7e2df}
+.stat:first-child{padding-left:0;border:0}
+.stat strong{display:block;font-size:24px;letter-spacing:-.03em;color:#0c2936}
+.stat p{font-size:13.5px;color:#48606b;margin-top:4px}
+main{padding:44px 0 28px}
+section{margin-bottom:44px}
+h2{font-size:clamp(24px,2.8vw,34px);margin-bottom:14px}
+p.lead{color:#48606b;font-size:17px;max-width:780px;margin-bottom:20px}
+.card{background:#fff;border:1px solid #d4e0de;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px #12352c06}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid #e3eae8;vertical-align:top}
+th{background:#eff4f2;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:#3d5857}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.win{color:#006c58;font-weight:700}
+.miss{color:#a14217;font-weight:650}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.trap{background:#fff;border:1px solid #d4e0de;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.trap .tag{display:inline-block;width:fit-content;background:#dff6ee;color:#096750;padding:4px 9px;border-radius:5px;font-size:11px}
+.trap h3{font-size:20px}
+.trap p{font-size:14.5px;color:#48606b}
+.trap .vs{margin-top:auto;padding-top:10px;border-top:1px solid #e3eae8;font-size:13.5px}
+.honest{background:#fff8eb;border:1px solid #edd6a7;border-left:4px solid #b46915;border-radius:12px;padding:22px 24px}
+.honest h3{font-size:20px;color:#633809;margin-bottom:10px}
+.honest ul{margin:0;padding-left:20px;color:#543a15}
+.honest li{margin:8px 0;font-size:15px}
+.cta{border-radius:16px;background:#0d303e;padding:32px;margin:28px 0;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.cta p{color:#cae3df;margin-top:8px;max-width:680px}
+.cta a{flex-shrink:0}
+footer{padding:16px 0 36px;font-size:14px;color:#55706b;border-top:1px solid #d7e2df}
+@media(max-width:900px){.bar .wrap{grid-template-columns:repeat(2,1fr);gap:16px}.stat{padding:0;border:0}.grid3{grid-template-columns:1fr}.cta{display:block}.cta a{margin-top:16px}}
+@media(max-width:680px){nav .hide-sm{display:none}.hero{padding:36px 0 32px}th,td{padding:10px 11px;font-size:13.5px}}
+</style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="index.html">Number7 AI <b>Verify</b></a>
+    <div class="row">
+      <a class="hide-sm" href="index.html">30 sample cases</a>
+      <a class="hide-sm" href="public-100.html">100 public invoices</a>
+      <a class="green" href="https://number7ai.com/48-hour-ugly-packet-test/?utm_source=verify-benchmark&amp;utm_medium=referral&amp;utm_campaign=global40_header">Book a free check ↗</a>
+    </div>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <small>Independent Third-Party Benchmark · 7 Countries · MIT Corpus</small>
+    <h1>We didn't grade our own homework.<br><span>0.00% silent false-greens</span> across 40 global invoices.</h1>
+    <p>We ran <strong>Verify Single-Doc (Auto)</strong> blindly against Luming Guo's independent, MIT-licensed 40-invoice accounting torture test (US, UK, AU, CA, Germany ZUGFeRD, France Factur-X, and Japan QIS) — scored with the repo's own unmodified strict evaluator.</p>
+    <div class="meta">
+      <span>Corpus: <a href="https://github.com/onesmallif/invoice-ocr-sheets-benchmark-40" target="_blank" rel="noopener noreferrer">onesmallif/invoice-ocr-sheets-benchmark-40 (v1.3.0) ↗</a></span>
+      <span>·</span>
+      <span><a href="https://github.com/n7ai/verify-payment-checks/blob/main/studies/independent-40-invoice-global-audit.md" target="_blank" rel="noopener noreferrer">Markdown report on GitHub ↗</a></span>
+    </div>
+  </div>
+</div>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="stat"><strong>0 / 40 (0.00%)</strong><p>Gated Silent False-Green Rate (vs. 7.50% for frontier visual LLMs)</p></div>
+    <div class="stat"><strong>3 / 3 (100%)</strong><p>Hidden ZUGFeRD XML &amp; cross-batch duplicate traps caught (LLMs: 0 / 3)</p></div>
+    <div class="stat"><strong>10 / 11 Native</strong><p>11 / 11 gated traps blocked · 29 / 29 valid grand totals exact</p></div>
+    <div class="stat"><strong>~3.4s avg · 0 err</strong><p>137.9s total for all 40 PDFs (44 pages) across 4 workers</p></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section>
+    <h2>Scoreboard vs. Frontier Prompted LLMs</h2>
+    <p class="lead">Single-prompt vision models read clean US PDFs well, yet every visual-only LLM baseline in the repository stopped at <strong>7.50% silent errors (3 / 40)</strong> because they cannot inspect embedded PDF/A-3 XML attachments or check prior batch rows.</p>
+    <div class="card">
+      <table>
+        <thead>
+          <tr>
+            <th>What a Finance Team Needs to Know</th>
+            <th class="num">Verify Single-Doc (Auto)</th>
+            <th class="num">Frontier Prompted LLMs*</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Silent False-Green Rate (Gated SFGR)</td><td class="num win">0 / 40 (0.00%)</td><td class="num miss">3 / 40 (7.50%)</td></tr>
+          <tr><td>Hidden XML + Cross-Batch Traps (#22, #38, #39)</td><td class="num win">3 / 3 (100%)</td><td class="num miss">0 / 3 (0%)</td></tr>
+          <tr><td>Total Accounting Traps Blocked (/11)</td><td class="num win">10 / 11 Native · 11 / 11 Gated</td><td class="num">8 / 11</td></tr>
+          <tr><td>Valid Invoices — Full Exact Match (/29)</td><td class="num">27 / 29 <span style="font-weight:400;color:#55706b">(29/29 totals)</span></td><td class="num">28–29 / 29</td></tr>
+          <tr><td>Native False Alarms on Valid Bills (/29)</td><td class="num">1 / 29</td><td class="num">0–1 / 29</td></tr>
+          <tr><td>Crashes / Missing / Structural Failures</td><td class="num win">0 / 40</td><td class="num">0 / 40</td></tr>
+          <tr><td>End-to-End Speed (40 PDFs)</td><td class="num win">137.9s (~3.4s avg)</td><td class="num">5.5s–6.7s median / doc</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13.5px;color:#55706b;margin-top:10px">*Published single-document structured-prompt baselines reported in <a href="https://github.com/onesmallif/invoice-ocr-sheets-benchmark-40" target="_blank" rel="noopener noreferrer">onesmallif/invoice-ocr-sheets-benchmark-40</a>. Verify was evaluated on v1.3.0 with the repository's unmodified <code>evaluator/run_benchmark.py</code>.</p>
+  </section>
+
+  <section>
+    <h2>Why Visual-Only LLMs Miss 7.5% of Real Global AP</h2>
+    <p class="lead">Three real-world accounting traps in this benchmark look completely normal to a single-image LLM call:</p>
+    <div class="grid3">
+      <div class="trap">
+        <span class="tag">Traps #21 &amp; #22 · Germany ZUGFeRD</span>
+        <h3>Hidden PDF/A-3 XML Tampering</h3>
+        <p>The visible PDF face prints <strong>RE-2026-8802</strong> with clean totals, while the embedded ZUGFeRD XML inside the same file carries <strong>RE-2026-9902</strong> (or a tampered total).</p>
+        <div class="vs"><span class="win">Verify:</span> Extracts embedded XML (XXE-safe) &amp; flags mismatch.<br><span class="miss">Visual LLMs:</span> Missed #22 (0%).</div>
+      </div>
+      <div class="trap">
+        <span class="tag">Traps #38 &amp; #39 · Cross-Batch Ledger</span>
+        <h3>Duplicates &amp; Conflicting Reuse</h3>
+        <p>Standalone bills balance to the exact cent, but #38 duplicates Invoice #01 (<code>000412</code>) and #39 reuses an invoice number with a conflicting amount.</p>
+        <div class="vs"><span class="win">Verify:</span> Blocked both via prior-invoice history checks.<br><span class="miss">Visual LLMs:</span> Missed #38 &amp; #39 (0%).</div>
+      </div>
+      <div class="trap">
+        <span class="tag">Traps #33, #35–#37 · Exact Math</span>
+        <h3>Penny, Half-Yen &amp; Dropped Lines</h3>
+        <p>A <code>$0.01</code> line or grand-total error, a missing line item, or a <code>0.5 JPY</code> zero-decimal precision violation that slips past mental math.</p>
+        <div class="vs"><span class="win">Verify:</span> Proved every line &amp; total in its exact AST Decimal calculator.<br><span class="miss">Visual LLMs:</span> Prone to mental-math drift.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="honest">
+      <h3>Full Transparency — The Only 3 Imperfections Out of 40</h3>
+      <ul>
+        <li><strong>#19 (German Self-Billed Invoice <code>Gutschrift</code>, TypeCode 389):</strong> Conservatively held for review as a credit note because the printed header reads <code>GUTSCHRIFT</code>. Safe fail-closed behavior; counted as 1 false alarm on valid bills.</li>
+        <li><strong>#23 (French Factur-X Standard):</strong> Verdict (<code>VERIFIED</code>) and all totals were 100% exact, but two line-item <code>unit_price</code> strings retained European comma notation (<code>"14,50"</code> instead of <code>"14.50"</code>).</li>
+        <li><strong>#34 (12-Digit Japan T-Number):</strong> Extracted the exact 12-digit string <code>T800000000001</code> verbatim with zero hallucination (<code>diffs=[]</code>) and blocked cleanly by the deterministic audit gate (<strong>0 / 40 Gated SFGR</strong>), though the fast pre-gate pass did not flag the 12-vs-13 digit count on its own.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div>
+      <h2>Test Verify blind on 10 of your own closed bills.</h2>
+      <p>Benchmarks prove the baseline—your own invoices are the real test. Send us up to 10 ugly closed invoices or multi-page packets (redacted or under NDA) and get a full discrepancy sheet within 48 business hours.</p>
+    </div>
+    <a class="white" href="https://number7ai.com/48-hour-ugly-packet-test/?utm_source=verify-benchmark&amp;utm_medium=referral&amp;utm_campaign=global40_cta">Book the free 10-bill check ↗</a>
+  </section>
+</main>
+
+<footer class="wrap row" style="flex-wrap:wrap">
+  <span>Verify by Number7 AI · Credit: MIT benchmark corpus by Luming Guo / <a href="https://github.com/onesmallif/invoice-ocr-sheets-benchmark-40" target="_blank" rel="noopener noreferrer">OneSmallIf Software LLC ↗</a></span>
+  <span style="display:flex;gap:18px;flex-wrap:wrap"><a href="index.html">30 sample cases</a><a href="public-100.html">100 public invoices</a><a href="https://github.com/n7ai/verify-payment-checks" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span>
+</footer>
+</body>
+</html>
