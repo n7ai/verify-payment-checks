@@ -126,6 +126,8 @@ These tests overlap with the library. We count each set separately. [Read the ea
 
 Give reviewers [the questions](practice.csv) first. Ask them to clear the payment, request a correction or ask for more evidence. Then open [the answer key](expected.csv). Count exact answers separately from decisions to clear or hold. Both a correction and a review put the payment on hold.
 
+Our local scorer (`eval/score.py`) also checks finding-level coverage on multi-issue traps (`V07`, `V21`, `V27`) — so a model that catches the `$500` mismatch on `V27` while missing the silent bank-account switch does not receive strict credit.
+
 These short exercises leave out page layout and handwriting. The published Verify results came from the PDFs. [Reuse the two tables with attribution](DATA-LICENSE.md) · [Cite the benchmark](CITATION.cff) · [Score your answers locally](eval/README.md)
 
 ## Free 10-case check (48 business hours)
