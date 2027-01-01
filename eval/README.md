@@ -16,6 +16,8 @@ Run the scorer from the repository root with Python 3.9 or newer.
 python eval/score.py path/to/predictions.jsonl --verbose
 ```
 
+For multi-issue cases (`V07`, `V21`, `V27`), `eval/score.py` also checks `reason` (and optional `findings`) to verify that secondary traps were not missed — for example, flagging `V27` for the `$500` words-vs-figures mismatch while missing the silent bank-account change. Pass `--strict-findings` to fail with a non-zero exit code if any required finding is missing.
+
 Count an incorrect clearance separately from a disagreement about why to hold a payment. [See the scoring notes](../evidence.md) and [reuse terms](../DATA-LICENSE.md).
 
 ## Compare the three runs
