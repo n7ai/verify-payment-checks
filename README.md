@@ -6,7 +6,7 @@ The work was signed off. The bill was still **₹35,400 too high**. Verify check
 
 **[Check the signed bill →](https://n7ai.github.io/verify-payment-checks/#V01)** · [Browse 30 examples](https://n7ai.github.io/verify-payment-checks/) · [Free PDF splitter](https://number7ai.com/tools/mixed-invoice-pdf-splitter/)
 
-**Quick jump:** [Test results](#how-did-verify-do) · [30 examples](#which-payment-are-you-checking) · [Raw AI comparison](#can-a-single-ai-call-check-an-invoice) · [130-shipment study](studies/fmcg-modern-trade-pod-audit-130.md) · [Run your own check](#run-your-own-24-case-check) · [Free 10-case check](#free-10-case-check-48-business-hours)
+**Quick jump:** [Test results](#how-did-verify-do) · [30 examples](#which-payment-are-you-checking) · [Independent 40-invoice global audit](studies/independent-40-invoice-global-audit.md) · [Raw AI comparison](#can-a-single-ai-call-check-an-invoice) · [130-shipment study](studies/fmcg-modern-trade-pod-audit-130.md) · [Run your own check](#run-your-own-24-case-check) · [Free 10-case check](#free-10-case-check-48-business-hours)
 
 ## Would the right bills go through?
 
@@ -116,6 +116,7 @@ The charges on [this public invoice](https://archive.org/details/6301725-Invoice
 
 | Test | What happened |
 |:---|:---|
+| [Independent 40-invoice global audit (MIT, 7 countries)](studies/independent-40-invoice-global-audit.md) | Ran blindly on [OneSmallIf's](https://github.com/onesmallif/invoice-ocr-sheets-benchmark-40) `v1.3.0` corpus (US/UK/AU/CA/DE ZUGFeRD/FR Factur-X/JP): **0 / 40 (0.00%)** Gated SFGR vs. `7.50%` for frontier single-doc LLMs; **3 / 3** hidden XML + duplicate traps caught (`0 / 3` for visual-only LLMs); `0` crashes in `~3.4s` avg. |
 | [Eight price checks](https://number7ai.com/research/how-to-evaluate-ai-invoice-checks/) | Verify flagged six incorrect bills and cleared two correct ones. Five were **$808.40** too high in total. On the sixth, two errors cancelled out. |
 | [100 public government invoices](https://n7ai.github.io/verify-payment-checks/public-100.html) | Audited 100 real FOIA/public invoice PDFs (246 pages) — **7 visually verified clerical errors** with permanent Internet Archive links. |
 | [130 real FMCG & modern-trade shipments (anonymized)](studies/fmcg-modern-trade-pod-audit-130.md) | **56.8%** of dispute value happened **before dispatch** (`11.1%` transit damage, `5.6%` short supply). Only **31.5%** clean auto-close; **5.6×** more verified dispute value vs. legacy OCR. |
