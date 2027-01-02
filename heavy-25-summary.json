@@ -1,0 +1,1064 @@
+[
+  {
+    "id": "H01",
+    "title": "26 - Change Order No. 26 CCA 3.pdf",
+    "category": "construction_change_order",
+    "pages": 52,
+    "archive_url": "https://archive.org/details/6445924-26-Change-Order-No-26-CCA-3-pdf",
+    "engine_mode": "multi_pass",
+    "status": "MISMATCH",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "Under Line A ($1,917,654), Regional Costs ($542,707) + Agency-specific Costs ($434,480) = $977,187, leaving $940,467 unallocated with no explanation.",
+        "kind": "allocation_mismatch",
+        "page": 23,
+        "quote": "Regional Costs: $542,707 / Agency-specific Costs: $434,480",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Row labeled GRAND TOTAL (A + B) prints $13,659,691 whereas A ($1,917,654) + B ($556,502) = $2,474,156 (difference $11,185,535). Likely includes unshown Section VI(1) Phase 1 total.",
+        "kind": "grand_total_label_mismatch",
+        "page": 23,
+        "quote": "GRAND TOTAL (A + B) | $13,659,691",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Handwritten amendment changes Section 76.3.12 to 76.3.13 (initialed RP 9/26/07 and AC 10/23/07), while the subheading immediately below reads 76.3.10.",
+        "kind": "numbering_discrepancy",
+        "page": 21,
+        "quote": "Section 76.3.12 [crossed out, handwritten 76.3.13] / 76.3.10 Phase 2 Development and Testing Period",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Section 76.3.5(c) conditions KCM's $1M early equipment payment on signing CCA#3 by September 26, 2007; Contractor signed Sep 26, 2007, while Agencies signed Oct 2\u201323, 2007.",
+        "kind": "execution_date_note",
+        "page": 20,
+        "quote": "upon the parties signing of CCA #3 by September 26, 2007, King County Metro (KCM) will pay $1M",
+        "group_id": "g1"
+      }
+    ]
+  },
+  {
+    "id": "H02",
+    "title": "13 - Change Order No. 13 CCA.pdf",
+    "category": "construction_change_order",
+    "pages": 44,
+    "archive_url": "https://archive.org/details/6445785-13-Change-Order-No-13-CCA-pdf",
+    "engine_mode": "multi_pass",
+    "status": "MISSING_PAGE",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "PDF page 30 is printed page 23 (ending mid-sentence in Section 11.4.3.2 System Integration Test Bed) and PDF page 31 is printed page 25 (starting with Section 11.4.5 System Commissioning). Printed page 24 is missing from the packet (21 PDF pages vs. 22 printed page numbers 13-34).",
+        "kind": "missing_page",
+        "page": 30,
+        "quote": "printed p.23 -> printed p.25 (printed p.24 omitted)",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Counterpart signature page for Central Puget Sound Regional Transit Authority (Sound Transit) is signed by Joan M Earl (CEO) but the Date line is blank.",
+        "kind": "missing_date",
+        "page": 7,
+        "quote": "By: Joan M Earl / Its: CEO / Date: [blank]",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Counterpart signature page for King County is signed (G.M.) and dated 9/2 with no year specified.",
+        "kind": "incomplete_date",
+        "page": 8,
+        "quote": "Date: 9/2",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Counterpart signature page for Pierce County Public Transportation Benefit Area (Pierce Transit) is signed (CEO) but the Date line is blank.",
+        "kind": "missing_date",
+        "page": 9,
+        "quote": "Its: CEO / Date: [blank]",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Change Order No. 13 opening execution date line is blank.",
+        "kind": "missing_date",
+        "page": 20,
+        "quote": "This Change Order to Contract #229944 (\"Change Order\") is executed as of _________,",
+        "group_id": "g1"
+      }
+    ]
+  },
+  {
+    "id": "H03",
+    "title": "32 - Change Order No. 32.pdf",
+    "category": "construction_change_order",
+    "pages": 29,
+    "archive_url": "https://archive.org/details/6446022-32-Change-Order-No-32-pdf",
+    "engine_mode": "multi_pass",
+    "status": "PASS",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "Attachment A (Amendment 28) preamble retains an unfilled date placeholder ('this ___ day of January, 2008'), while Change Order No. 32 was executed as of 6-12-08 with signatures dated May 14 to June 12, 2008. Per Section 8.2 (p18), Amendment 28 is amended without further execution.",
+        "kind": "date_placeholder",
+        "page": 28,
+        "quote": "This Amendment 28 to the Contract for the Design, Implementation, Operation and Maintenance of the Regional Fare Coordination System is entered into this ___ day of January, 2008",
+        "group_id": "g1"
+      }
+    ]
+  },
+  {
+    "id": "H04",
+    "title": "11 - Change Order No. 11.pdf",
+    "category": "construction_change_order",
+    "pages": 24,
+    "archive_url": "https://archive.org/details/6445761-11-Change-Order-No-11-pdf",
+    "engine_mode": "single_doc",
+    "status": "PASS",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": []
+  },
+  {
+    "id": "H05",
+    "title": "ICAF Transportation Invoice June 2018",
+    "category": "transportation_invoice",
+    "pages": 14,
+    "archive_url": "https://archive.org/details/6426990-ICAF-Transportation-Invoice-June-2018",
+    "engine_mode": "single_doc",
+    "status": "PASS",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": []
+  },
+  {
+    "id": "H06",
+    "title": "08 13 2018 Virtus Invoice",
+    "category": "county_treasurer_invoice",
+    "pages": 20,
+    "archive_url": "https://archive.org/details/6218740-08-13-2018-Vitrus-Invoice-From-County-Treasurer",
+    "engine_mode": "single_doc",
+    "status": "MISMATCH",
+    "groups": 1,
+    "dispute_amount": "0.41",
+    "anomalies": [
+      {
+        "detail": "On Page 17 (Invoice #18530123), the cost breakdown calculates the invoice amount as Original ACV ($9,377.07) minus prior payment on 3-9-18 ($6,759.74), which computes to $2,617.33. However, the printed Inv Amt, line amount, and invoice total are $2,617.74, resulting in an overcharge/math error of $0.41.",
+        "kind": "math_error",
+        "page": 17,
+        "quote": "Original ACV $9,377.07\\nPd 3-9-18 $6,759.74\\nInv Amt $2,617.74",
+        "severity": "medium"
+      }
+    ]
+  },
+  {
+    "id": "H07",
+    "title": "03 05 2018 Virtus Invoice",
+    "category": "county_treasurer_invoice",
+    "pages": 18,
+    "archive_url": "https://archive.org/details/6218741-03-05-2018-Vitrus-Invoice-From-County-Treasurer",
+    "engine_mode": "single_doc",
+    "status": "PASS",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "Invoices 3450 (page 15) and 3451 (page 17) state in the description text: 'Total price is $68,686 / 50% due for materials $34,434 / Balance due upon completion $34,434' (a transposition typo of $34,343, summing to $68,868). Both invoices bill the full $68,686.00 amount on the line item and total, which was reviewed, approved, and paid in full on check 373740.",
+        "kind": "narrative_typographical_discrepancy",
+        "page": 15,
+        "quote": "Total price is $68,686 / 50% due for materials $34,434 / Balance due upon completion $34,434",
+        "severity": "low"
+      }
+    ]
+  },
+  {
+    "id": "H08",
+    "title": "LRG Jan 18 Grant Invoice",
+    "category": "grant_reimbursement_invoice",
+    "pages": 25,
+    "archive_url": "https://archive.org/details/6157986-LRG-Jan-18-Grant-Invoice",
+    "engine_mode": "multi_pass",
+    "status": "NEEDS_HUMAN",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "Category I (Provider Costs) claims $191,506.49 (94.57% of the $202,509.29 invoice), but no supporting provider invoices, itemization, or sub-recipient backup documents are included in this 25-page packet.",
+        "kind": "missing_backup",
+        "page": 4,
+        "quote": "191,506.49",
+        "group_id": "g1"
+      },
+      {
+        "detail": "The Line Item Invoice for $202,509.29 contains no contractor signature, date, or certification block.",
+        "kind": "missing_signature",
+        "page": 2,
+        "quote": "LINE ITEM INVOICE",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Amazon order #111-0127605-9109838 ($4.19) shows status 'Not Yet Shipped' on the printed order page.",
+        "kind": "unshipped_order_receipt",
+        "page": 11,
+        "quote": "Not Yet Shipped",
+        "group_id": "g1"
+      },
+      {
+        "detail": "The Tax Liability Report covers Dec 01 - Dec 31, 2017 with handwritten note 'PR Taxes - Paid 1/15/18', but no bank debit or payment confirmation is attached. Claimed $2,284.60 equals Federal Tax Amount ($1,960.09) + GA Income Tax Amount ($324.51), while GA Income Tax Paid shows $963.19 (-$638.68 owed).",
+        "kind": "incomplete_tax_backup",
+        "page": 18,
+        "quote": "PR Taxes - Paid 1/15/18",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Ocmulgee Brewpub ($31.39 + $4.00 handwritten tip, unsigned) and Sang Thai Isaan Restaurant ($36.39 + $6.00 handwritten tip = $42.39) are credit card slips only, with no itemized receipts or meeting attendee/purpose notes. Only pre-tip charges ($31.39 and $36.39, total $67.78) are claimed on page 4.",
+        "kind": "missing_itemization",
+        "page": 19,
+        "quote": "Grant- meetings",
+        "group_id": "g1"
+      }
+    ]
+  },
+  {
+    "id": "H09",
+    "title": "Detention center invoices",
+    "category": "municipal_facility_invoices",
+    "pages": 41,
+    "archive_url": "https://archive.org/details/6206308-Detention-center-invoices",
+    "engine_mode": "multi_pass",
+    "status": "PASS",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "Both distinct invoices (Inv. 560 paid 8/7/15 and Inv. 561 paid 9/4/15) carry the description 'AUGUST 2015 INMATE MEDICAL SERVICE', with no September 2015 entry. Appears to be a clerical month typo on Inv. 561 rather than a duplicate payment.",
+        "kind": "description_typo",
+        "page": 38,
+        "quote": "70357 ... 8,314.58 ... AUGUST 2015 INMATE MEDICAL SERVICE / 71064 ... 8,314.58 ... AUGUST 2015 INMATE MEDICAL SERVICE",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Both distinct invoices (Inv. 587 paid 10/21/16 and Inv. 593 paid 12-2-16) carry the description 'OCT.2016 INMATE MEDICAL SERVICES', with no November 2016 entry. Appears to be a clerical month typo on Inv. 593 rather than a duplicate payment.",
+        "kind": "description_typo",
+        "page": 39,
+        "quote": "81469 ... 8,672.11 ... OCT.2016 INMATE MEDICAL SERVICES / 82598 ... 8,672.11 ... OCT.2016 INMATE MEDICAL SERVICES",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Invoice 712 (paid 7/5/18, FY 2019/1) is labeled 'JULY 2019 INMATE MEDICAL SERVICES' \u2014 year typo for July 2018 given the payment date and monthly sequence.",
+        "kind": "description_typo",
+        "page": 37,
+        "quote": "102986 ... 7/5/18 ... JULY 2019 INMATE MEDICAL SERVICES",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Document 80694 ($8,672.11, SEPT.2016 INMATE MEDICAL SERVICES) and Document 80938 ($287.50, 7/13/16 REIMB.LABCORP CHARGE) both print INVOICE: 585; different amounts and checks confirm distinct charges.",
+        "kind": "shared_invoice_no",
+        "page": 38,
+        "quote": "80694 ... INVOICE: 585 ... 8,672.11 / 80938 ... INVOICE: 585 ... 287.50",
+        "group_id": "g1"
+      }
+    ]
+  },
+  {
+    "id": "H10",
+    "title": "NCIC Invoices",
+    "category": "vendor_invoices_packet",
+    "pages": 35,
+    "archive_url": "https://archive.org/details/6183537-NCIC-Invoices",
+    "engine_mode": "multi_pass",
+    "status": "MISMATCH",
+    "groups": 11,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "Page 1 appears cropped/redacted above the 'Contact:' line and below the single line item; no vendor header, invoice number, invoice date, subtotal/tax/grand total, or signature block is visible on Page 1.",
+        "kind": "incomplete_scan",
+        "page": 1,
+        "quote": "Contact: / Item Code 00010 DEBIT TIME / STANLY 1.000 $5,232.740 $5,232.74",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Page 3 shows only the line-item table (Item Code 00010, DEBIT TIME / STANLY, $5,266.66); the top header (only the bottom of 'Contact:' is visible), invoice number, date, seller/buyer details, and total/tax footer are cropped or redacted.",
+        "kind": "cropped_or_redacted_header",
+        "page": 3,
+        "quote": "Item Code Description UM Quantity Price Amount 00010 DEBIT TIME / STANLY 1.000 $5,266.660 $5,266.66",
+        "group_id": "g2"
+      },
+      {
+        "detail": "Minor typographical error in memo field spelling 'INVOIVE' instead of 'INVOICE'.",
+        "kind": "typo",
+        "page": 4,
+        "quote": "INVOIVE#0012930-IN",
+        "group_id": "g2"
+      },
+      {
+        "detail": "Page 5 displays only the line-item table without the vendor header, invoice number, invoice date, or printed subtotal/grand total footer.",
+        "kind": "partial_document",
+        "page": 5,
+        "quote": "Item Code | Description | UM | Quantity | Price | Amount | 00010 | DEBIT TIME / STANLY | 1.000 | $5,835.070 | $5,835.07",
+        "group_id": "g3"
+      },
+      {
+        "detail": "All three signature lines beneath 'Sign:' on the voucher/receipt continuation page are blank, leaving no visible approval signature.",
+        "kind": "missing_signature",
+        "page": 6,
+        "quote": "Sign:",
+        "group_id": "g3"
+      },
+      {
+        "detail": "Top edge of the reference line 'INVOICE#0012763-N' is slightly clipped during scanning.",
+        "kind": "clipped_scan",
+        "page": 6,
+        "quote": "INVOICE#0012763-N",
+        "group_id": "g3"
+      },
+      {
+        "detail": "Page 8 shows only the clipped top line ('Contact:') and a single line-item row ($5,270.98); the invoice header, invoice number, vendor/buyer details, date, tax, and grand total are cropped off.",
+        "kind": "cropped_scan",
+        "page": 8,
+        "quote": "00010 DEBIT TIME 1.000 $5,270.980 $5,270.98",
+        "group_id": "g4"
+      },
+      {
+        "detail": "Page 10 is clipped across the top of 'INVOICE # 0012442-IN' and shows only the signature line and Fund Balance ($2097.50); the upper portion of the voucher/receipt is missing from the scan.",
+        "kind": "cropped_scan",
+        "page": 10,
+        "quote": "INVOICE # 0012442-IN JANUARY 1-31 Fund Balance: $2097.50",
+        "group_id": "g4"
+      },
+      {
+        "detail": "Page 12 contains only a clipped bottom fragment (partial 'DEBIT TIME' text at top, handwritten signature, and 'Fund Balance: $2934.00') with no receipt/check number header to conclusively link it to page 13 or a sibling page.",
+        "kind": "clipped_or_split_page",
+        "page": 12,
+        "quote": "Sign: ... Fund Balance: $2934.00",
+        "group_id": "g5"
+      },
+      {
+        "detail": "Payment receipt Rcpt #327749 / Check #5078 for $6583.04 to NCIC has no supporting vendor invoice or line-item breakdown inside pages 12-13.",
+        "kind": "missing_supporting_invoice",
+        "page": 13,
+        "quote": "Amount: $6583.04 Paid To: NCIC Date: 1/25/2019 Rcpt #327749 Check #5078",
+        "group_id": "g5"
+      },
+      {
+        "detail": "Page 14 shows only the cropped item table row (Item Code 00010, DEBIT TIME / STANLY CO, $5,216.47) without the invoice header (vendor, invoice #, invoice date, bill-to) or printed subtotal/total footer. Page 15 is likewise cropped above 'Debit Time Invoice #0012103-IN' and shows only the signature line and Fund Balance ($4600.46).",
+        "kind": "clipped_scan_missing_header_footer",
+        "page": 14,
+        "quote": "Item Code | Description | UM | Quantity | Price | Amount / 00010 | DEBIT TIME / STANLY CO | 1.000 | $5,216.470 | $5,216.47",
+        "group_id": "g6"
+      },
+      {
+        "detail": "Two distinct receipts/checks dated 30 days apart both pay $4,755.58 to NCIC referencing Invoice #0011819-IN: Check #5019 / Rcpt #299679 on 10/15/2018 (pp. 21-22) and Check #5044 / Rcpt #307697 on 11/14/2018 (pp. 19-20), totaling $9,511.16 ($4,755.58 excess over the single invoice line item).",
+        "kind": "duplicate_invoice_payment",
+        "page": 20,
+        "quote": "11/14/2018 Rcpt #307697 Check #5044 / DEBIT TIME/ INVOICE #0011819-IN",
+        "group_id": "g7"
+      },
+      {
+        "detail": "Only the line-item row (Item Code 00010, DEBIT TIME / STANLY, Qty 1.000, Price $4,755.580, Amount $4,755.58) is visible; vendor header, invoice number, invoice date, and grand total are cropped off the page.",
+        "kind": "cropped_partial_scan",
+        "page": 17,
+        "quote": "00010 DEBIT TIME / STANLY 1.000 $4,755.580 $4,755.58",
+        "group_id": "g7"
+      },
+      {
+        "detail": "Page 23 is severely cropped/truncated: the top edge cuts off 'Contact:' and omits invoice header, invoice number, date, vendor/buyer names, and subtotal/tax/grand total lines; only the single line-item row is visible.",
+        "kind": "truncated_scan",
+        "page": 23,
+        "quote": "00010 DEBIT TIME 1.000 $5,293.940 $5,293.94",
+        "group_id": "g8"
+      },
+      {
+        "detail": "Page 25 is severely cropped/truncated: top printed text is cut off and illegible, and the handwritten signature overlapping the horizontal lines is illegible without guessing; no date, printed signer name, or payment amount is visible.",
+        "kind": "truncated_scan",
+        "page": 25,
+        "quote": "Sign: [signature] Fund Balance: $712.22",
+        "group_id": "g8"
+      },
+      {
+        "detail": "Pages 29 and 30 (stamped COPY) capture only a single line-item row (DEBIT TIME, 1.000 x 4,434.900 = 4,434.90) with both the invoice header (vendor, invoice #, date) and totals section (subtotal, tax, fees, grand total) missing/cropped out, leaving a $439.96 gap vs. Check #4937 ($4,874.86) on page 28.",
+        "kind": "unreconciled_cropped_invoice",
+        "page": 29,
+        "quote": "00010 DEBIT TIME 1.000 4,434.900 4,434.90",
+        "group_id": "g9"
+      },
+      {
+        "detail": "Page 30 is a duplicate COPY of the cropped line-item table on page 29.",
+        "kind": "duplicate_copy_page",
+        "page": 30,
+        "quote": "COPY",
+        "group_id": "g9"
+      },
+      {
+        "detail": "Payment receipt Rcpt #265461 / Check #4916 ($4012.43, dated 6/11/2018) references INVOICE # 0011242-IN in the Memo line, but the supporting invoice is not present on pages 33-34 and is not listed among the sibling group visible_refs.",
+        "kind": "missing_supporting_invoice",
+        "page": 33,
+        "quote": "Memo: Debit Time INVOICE # 0011242-IN",
+        "group_id": "g10"
+      },
+      {
+        "detail": "Page 34 is a blank scanned page with only minor dust specks along the left margin and no commercial content (flagged as possible repeat of page 9, likely another blank page).",
+        "kind": "blank_page",
+        "page": 34,
+        "quote": "[blank page]",
+        "group_id": "g10"
+      },
+      {
+        "detail": "Page 35 shows only a payment summary ($3,773.40, Check #4861, Rcpt #248353) with no supporting NCIC invoice, line-item breakdown, or debit-time statement to reconcile the total against.",
+        "kind": "missing_backup",
+        "page": 35,
+        "quote": "Amount: $3773.40 | Paid To: NCIC | Memo: General Fund For Debit time",
+        "group_id": "g11"
+      },
+      {
+        "detail": "No approval signature, reviewer initials, or certification stamp is present on the payment record on Page 35.",
+        "kind": "missing_approval",
+        "page": 35,
+        "quote": "Paid By: General Fund | Date: 4/6/2018 Rcpt #248353 Check #4861",
+        "group_id": "g11"
+      }
+    ]
+  },
+  {
+    "id": "H11",
+    "title": "Re ATA Expenditure Report and Invoice #2 4 13 2017",
+    "category": "expenditure_invoice_packet",
+    "pages": 14,
+    "archive_url": "https://archive.org/details/5697175-Re-ATA-Expenditure-Report-and-Invoice-2-4-13-2017",
+    "engine_mode": "single_doc",
+    "status": "MISSING_PAGE",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "Pages 3 through 14 are completely blank printout pages. The referenced attachment 'LFCS April Invoice.pdf' and the supporting 3rd Quarter Expenditure Report are missing from the packet.",
+        "kind": "missing_attachment_and_blank_pages",
+        "page": 3,
+        "quote": "Print Page 3 of 14",
+        "severity": "high"
+      }
+    ]
+  },
+  {
+    "id": "H12",
+    "title": "FOIA Request 19-174 - Candice Garcia - 10.1.19 Email Chain Documents - Invoices",
+    "category": "email_plus_invoices_packet",
+    "pages": 12,
+    "archive_url": "https://archive.org/details/6474134-FOIA-Request-19-174-Candice-Garcia-10-1-19-Email",
+    "engine_mode": "single_doc",
+    "status": "PASS",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": []
+  },
+  {
+    "id": "H13",
+    "title": "Invoice From 7 25 17 to 12 7 18",
+    "category": "multi_month_invoice_binder",
+    "pages": 59,
+    "archive_url": "https://archive.org/details/5686969-Invoice-From-7-25-17-to-12-7-18",
+    "engine_mode": "multi_pass",
+    "status": "MISSING_PAGE",
+    "groups": 19,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "Page 4 lists the $110.00 court reporter disbursement vendor as 'Lance Randal, Inc.', whereas the attached supporting invoice on Page 5 (Invoice #207977, $110.00, Judge Bailey Reporter Attendance) is issued by 'United Reporting, Inc.' Amounts match exactly ($110.00).",
+        "kind": "vendor_name_mismatch",
+        "page": 4,
+        "quote": "Service of Process Hearing: Judge Bailey Reporter Attendance - Lance Randal, Inc. 110.00",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Several professional services descriptions on Pages 1\u20133 contain black FOIA/privilege redactions; billed hours and dollar amounts remain fully legible and reconcile exactly.",
+        "kind": "redaction_note",
+        "page": 1,
+        "quote": "Review And Analyze [REDACTED]",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Four short text phrases in the legal service descriptions on Page 10 (09/23/17 siz, 09/25/17 siz x2, 09/26/17 siz) are blacked out/redacted; hours and dollar amounts remain fully legible and verify cleanly.",
+        "kind": "redaction",
+        "page": 10,
+        "quote": "Develop Strategy For [redacted] / Concerning [redacted]",
+        "group_id": "g3"
+      },
+      {
+        "detail": "Two service descriptions on page 12 (10/03/17 siz and 10/05/17 siz) contain blacked-out redactions; hours and amounts remain legible and reconcile cleanly.",
+        "kind": "redaction",
+        "page": 12,
+        "quote": "Review And Analyze Relevant Florida Case Law Concerning [REDACTED]",
+        "group_id": "g4"
+      },
+      {
+        "detail": "Westlaw Research disbursement ($177.81) on page 12 has no date or attached receipt within pages 12-13.",
+        "kind": "missing_backup",
+        "page": 12,
+        "quote": "Westlaw Research 177.81",
+        "group_id": "g4"
+      },
+      {
+        "detail": "Invoice #198117 prints 'Page 1 of 4' through 'Page 3 of 4' (Pages 14-16), but Page 4 of 4 is missing from this group; Page 17 is the Sylvia Evans Court Reporting backup invoice and the next sibling group starts with Invoice #198890.",
+        "kind": "missing_page",
+        "page": 16,
+        "quote": "Page 3 of 4",
+        "group_id": "g5"
+      },
+      {
+        "detail": "46 of 47 service lines imply an exact rate of $212.80/hr; this single line implies $208.60/hr ($1.26 lower than 0.30 x $212.80 = $63.84). No rate column is printed on the invoice, and line amounts sum exactly to $6,489.14.",
+        "kind": "rate_variance",
+        "page": 14,
+        "quote": "10/16/17 siz Tend To Discovery Issues 0.30 62.58",
+        "group_id": "g5"
+      },
+      {
+        "detail": "Several service descriptions contain black-box redactions (Pages 14-15), typical of FOIA/privilege-redacted public-sector legal bills; hours and amounts remain legible and fully verifiable.",
+        "kind": "redaction",
+        "page": 14,
+        "quote": "10/23/17 mhm Review And Analyze [redacted] 1.00 212.80",
+        "group_id": "g5"
+      },
+      {
+        "detail": "A portion of the service description for the 12/05/17 time entry (siz, 2.50 hrs, $532.00) is redacted; hours and dollar amounts remain fully legible.",
+        "kind": "redaction",
+        "page": 18,
+        "quote": "12/05/17 siz Tend To Various Public Records And [redacted] 2.50 532.00",
+        "group_id": "g6"
+      },
+      {
+        "detail": "Invoice # 201049 is stamped 'REVISED' and applies a -$1,501.92 credit for time entries on Invoice 195137 (outside this group; referenced in sibling group g1, pages 1-5).",
+        "kind": "revised_invoice_credit",
+        "page": 21,
+        "quote": "REVISED",
+        "group_id": "g8"
+      },
+      {
+        "detail": "Westlaw Research disbursement of $73.24 on page 22 has no date printed and no supporting backup receipt attached within pages 21-22.",
+        "kind": "missing_backup_receipt",
+        "page": 22,
+        "quote": "Westlaw Research 73.24",
+        "group_id": "g8"
+      },
+      {
+        "detail": "Invoice #204188 lists $10.00 for 'Parking 03/14/18' (posted 05/01/18) and $578.08 for 'Westlaw Research' ($588.08 total) with no supporting receipt or vendor backup pages attached in this group (pp. 32\u201336).",
+        "kind": "missing_backup_disbursement",
+        "page": 35,
+        "quote": "Parking 03/14/18 ... 10.00; Westlaw Research ... 578.08",
+        "group_id": "g11"
+      },
+      {
+        "detail": "Several narrative descriptions in the professional services table on pp. 32\u201334 have black redaction bars (privilege/FOIA). All dates, initials, hours, and amounts remain fully legible and verified.",
+        "kind": "redacted_narrative",
+        "page": 32,
+        "quote": "Review And Analyze Relevant Florida Case Law Concerning [REDACTED]",
+        "group_id": "g11"
+      },
+      {
+        "detail": "Weiss Serota Invoice # 205270 prints 'Page 1 of 4' (p.37), 'Page 2 of 4' (p.38), and 'Page 3 of 4' (p.39), but Page 4 of 4 is missing from the packet; p.40 is United Reporting Invoice # 225243.",
+        "kind": "missing_page",
+        "page": 39,
+        "quote": "Page 3 of 4",
+        "group_id": "g12"
+      },
+      {
+        "detail": "No vendor invoice or backup receipt is attached in pages 37\u201340 for Baron Messenger Service courier ($54.42), Photocopies ($0.20), or Westlaw Research ($246.15), totaling $300.77.",
+        "kind": "missing_backup",
+        "page": 39,
+        "quote": "Total Disbursements Incurred $712.52",
+        "group_id": "g12"
+      },
+      {
+        "detail": "Timekeepers siz, mhm, and mjp are consistently billed at $212.80/hr, whereas egg is billed at $213.00/hr (07/04/18 and 07/05/18) and akr is billed at $213.00/hr on 06/26/18 (0.70 hrs = $149.10) and $212.80/hr on 06/29/18 (1.00 hrs = $212.80). No contract rate schedule is included in pages 41-43.",
+        "kind": "rate_variation",
+        "page": 42,
+        "quote": "06/26/18 akr Research 0.70 149.10 | 06/29/18 akr Research 1.00 212.80",
+        "group_id": "g13"
+      },
+      {
+        "detail": "Parking disbursements posted on 06/18/18 reference earlier hearing dates (04/04/18, 04/17/18, and 02/21/18) for Matthew H. Mandel, P.A.",
+        "kind": "lagged_disbursement_date",
+        "page": 43,
+        "quote": "06/18/18 Parking 02/21/18 Parking - Attend Hearing At Dade County Courthouse... 10.00",
+        "group_id": "g13"
+      },
+      {
+        "detail": "Weiss Serota Invoice #207234 prints Page 1 of 4 through Page 3 of 4 on pages 44\u201346, but Page 4 of 4 is absent from this group (page 47 is the United Reporting, Inc. backup invoice).",
+        "kind": "missing_page",
+        "page": 46,
+        "quote": "Page 3 of 4",
+        "group_id": "g14"
+      },
+      {
+        "detail": "Five parking charges ($57.00 total) on page 45 and one FedEx charge ($13.05) on page 46 lack supporting receipts in pages 44\u201347. Only the $95.00 court reporter charge has backup (page 47).",
+        "kind": "missing_backup",
+        "page": 45,
+        "quote": "Parking 03/14/18 Parking - Hearing / Case Management Conference - Samuel I. Zeskind 12.00",
+        "group_id": "g14"
+      },
+      {
+        "detail": "Service descriptions on pages 44\u201345 contain black-box FOIA / privilege redactions; all hours and dollar amounts remain fully legible and reconcile accurately.",
+        "kind": "redacted_field",
+        "page": 44,
+        "quote": "Analyze Matters Re",
+        "group_id": "g14"
+      },
+      {
+        "detail": "Weiss Serota Invoice #210336 prints 'Page 1 of 4' (p.54), 'Page 2 of 4' (p.55), and 'Page 3 of 4' (p.56); no printed 'Page 4 of 4' appears in this group (Page 57 is the attached United Reporting, Inc. backup Invoice #234476). All invoice totals and balance due appear complete on Page 56.",
+        "kind": "missing_page",
+        "page": 56,
+        "quote": "Invoice # 210336 | Page 3 of 4",
+        "group_id": "g18"
+      }
+    ]
+  },
+  {
+    "id": "H14",
+    "title": "Mesa Vista Invoices 2016",
+    "category": "facility_vendor_invoices",
+    "pages": 52,
+    "archive_url": "https://archive.org/details/6243233-Mesa-Vista-Invoices-2016",
+    "engine_mode": "multi_pass",
+    "status": "PASS",
+    "groups": 22,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "The 'Re:' matter description line on Statement No. 3 (Page 48) is redacted with a solid black box. Per audit rules, redacted FOIA fields are noted neutrally and not treated as arithmetic errors.",
+        "kind": "redaction",
+        "page": 48,
+        "quote": "Re: [redacted]",
+        "group_id": "g19"
+      }
+    ]
+  },
+  {
+    "id": "H15",
+    "title": "062 Exhibit E Heitner Invoices",
+    "category": "legal_billing_invoices",
+    "pages": 49,
+    "archive_url": "https://archive.org/details/6282148-62-Exhibit-E-Heitner-Invoices",
+    "engine_mode": "multi_pass",
+    "status": "NEEDS_HUMAN",
+    "groups": 17,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "Page 3 lists 12 dated narrative service entries (05/01/19\u201305/31/19) without individual hours, hourly rates, timekeeper names, or per-line fee amounts, preventing independent bottom-up verification of the $1,248.00 total.",
+        "kind": "missing_line_item_detail",
+        "page": 3,
+        "quote": "Professional Services Rendered: ... TOTAL FEES $1,248.00",
+        "group_id": "g2"
+      },
+      {
+        "detail": "Page 6 lists 8 narrative service entries (04/05/19\u201304/28/19) with no individual hours, hourly rates, timekeeper names, or per-line fee amounts; only the lump-sum TOTAL FEES of $624.00 is printed, preventing independent line-item arithmetic proof.",
+        "kind": "missing_itemized_rates_and_hours",
+        "page": 6,
+        "quote": "TOTAL FEES $624.00",
+        "group_id": "g3"
+      },
+      {
+        "detail": "Page 23 lists 8 dated legal service entries (10/02/18\u201310/26/18) with no individual hours, hourly rates, or per-line dollar amounts; only the lump-sum TOTAL FEES of $2,194.50 is printed.",
+        "kind": "missing_itemized_rates",
+        "page": 23,
+        "quote": "TOTAL FEES $2,194.50",
+        "group_id": "g9"
+      },
+      {
+        "detail": "Invoice # 856665 lists 14 dated narrative service entries (11 on p. 32, 3 on p. 33) with no hours, hourly rates, timekeeper IDs, or per-line dollar amounts. The printed TOTAL FEES ($2,709.00) + TOTAL COSTS ($0.00) = $2,709.00 reconciles with the Remittance Copy, but the fee amount cannot be independently recomputed line by line.",
+        "kind": "missing_itemization",
+        "page": 32,
+        "quote": "For Professional Services Rendered:",
+        "group_id": "g12"
+      },
+      {
+        "detail": "Two 04/02/18 narrative descriptions on page 41 are partially redacted, and no individual hours, hourly rates, or line-item amounts are printed for the four service entries; only the aggregate TOTAL FEES of $1,116.50 is shown.",
+        "kind": "redaction_or_missing_breakdown",
+        "page": 41,
+        "quote": "04/02/18 Telephone call with E. Wenger, CPA [REDACTED] / TOTAL FEES $1,116.50",
+        "group_id": "g15"
+      }
+    ]
+  },
+  {
+    "id": "H16",
+    "title": "Invoices FOIA 2019 02 - Breakfast meeting expenses",
+    "category": "municipal_expense_invoices",
+    "pages": 42,
+    "archive_url": "https://archive.org/details/6168009-Invoices-FOIA-2019-02-Breakfast-meeting-expenses",
+    "engine_mode": "multi_pass",
+    "status": "NEEDS_HUMAN",
+    "groups": 21,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "Page 2 row 5/1/2018 (Imani Catering, $325.00) prints OBJ code '420' without a leading zero, whereas all other rows on pages 2\u20134 print '0420'. Minor formatting variance only; no dollar impact.",
+        "kind": "formatting_inconsistency",
+        "page": 2,
+        "quote": "420 13LOC-1 13000-1 $325.00",
+        "group_id": "g2"
+      },
+      {
+        "detail": "The coffee/Tea description lists '2 Regular' and '1 Tea' (3 beverage items), while the billed Quantity is 2 at 15.99 = 31.98. Arithmetic for the billed line is exact (diff 0.00), so this may reflect a unit/description convention or an unbilled beverage.",
+        "kind": "description_qty_discrepancy",
+        "page": 5,
+        "quote": "coffee/Tea | serves 8-10 people 2 Regular 1 Tea | 15.99 | 2 | 31.98",
+        "group_id": "g3"
+      },
+      {
+        "detail": "Both Peaches Kitchen receipts (Pages 10 and 11) are manual credit card customer copies with blank TIP and TOTAL lines and no itemized food/tax breakdown to reconcile against the 8-item catering request email on Page 12.",
+        "kind": "missing_itemized_invoice",
+        "page": 10,
+        "quote": "AMOUNT $150.00 / TIP $__________ / TOTAL $__________",
+        "group_id": "g6"
+      },
+      {
+        "detail": "Page 11 receipt is dated 11/11/18 (two days before the 11/13/18 breakfast event) for $175.00 with blank TIP and TOTAL lines and no itemized invoice or deposit explanation.",
+        "kind": "blank_tip_and_total",
+        "page": 11,
+        "quote": "11/11/18 4:49 PM / AMOUNT $175.00 / TIP $__________ / TOTAL $__________",
+        "group_id": "g6"
+      },
+      {
+        "detail": "The coffee/Tea line item description lists '2 Regular' and '1 Tea' (3 items total) while the billed Quantity is 2 at $15.99 each ($31.98). Arithmetic is exact (2 x 15.99 = 31.98), so this appears to be a minor description/quantity discrepancy or complimentary tea.",
+        "kind": "description_quantity_note",
+        "page": 13,
+        "quote": "coffee/Tea | serves 8-10 people 2 Regular 1 Tea | 15.99 | 2 | 31.98",
+        "group_id": "g7"
+      },
+      {
+        "detail": "The 'coffee/Tea' line description lists '2 Regular' and '1 Tea' (3 items total), whereas the billed Quantity is 2 at $15.99 each ($31.98). Arithmetic for Quantity 2 \u00d7 $15.99 = $31.98 is exact.",
+        "kind": "line_description_note",
+        "page": 17,
+        "quote": "coffee/Tea | serves 8-10 people 2 Regular 1 Tea | 15.99 | 2 | 31.98",
+        "group_id": "g9"
+      },
+      {
+        "detail": "The TERMS box states 'Due on receipt', whereas the footer payment instructions state 'Net 7 Days From The Billing End Date On The Invoice.'",
+        "kind": "conflicting_terms",
+        "page": 18,
+        "quote": "TERMS: Due on receipt / Net 7 Days From The Billing End Date On The Invoice.",
+        "group_id": "g10"
+      },
+      {
+        "detail": "Both Square invoices contain a conflicting delivery date ('Tuesday April 4th 2017') that predates the event title ('September 18th, 2018') and invoice/payment dates (September 14 and 19, 2018) by ~17 months; likely an outdated template line.",
+        "kind": "date_conflict",
+        "page": 19,
+        "quote": "Deliver around 8am to John Wilson Building on Tuesday April 4th 2017",
+        "group_id": "g11"
+      },
+      {
+        "detail": "Same conflicting template delivery date ('Tuesday April 4th 2017') appears on the deposit invoice for the September 18, 2018 breakfast.",
+        "kind": "date_conflict",
+        "page": 20,
+        "quote": "Deliver around 8am to John Wilson Building on Tuesday April 4th 2017",
+        "group_id": "g11"
+      },
+      {
+        "detail": "The Dutch Mill Catering merchant copy receipt is laid directly over the center of Great American Corp. Invoice GA20700, obscuring parts of the vendor header, bill-to/ship-to details, payment terms, and full line-item descriptions.",
+        "kind": "overlapping_document",
+        "page": 21,
+        "quote": "DUTCH MILL CATERING ... MERCHANT COPY",
+        "group_id": "g12"
+      },
+      {
+        "detail": "Invoice is billed under Great American Corp. while the attached Mastercard receipt prints Dutch Mill Catering. Both list the identical address (2335 Bladensburg Rd, Washington, DC 20018) and matching invoice number (GA20700 / 20700) for $323.80.",
+        "kind": "vendor_name_variant",
+        "page": 21,
+        "quote": "DUTCH MILL CATERING / 2335 BLADENSBURG RD / WASHINGTON, DC 20018",
+        "group_id": "g12"
+      },
+      {
+        "detail": "The Mastercard receipt signature line is blank; Entry Method is Manual and Mode is Online.",
+        "kind": "unsigned_receipt",
+        "page": 21,
+        "quote": "Entry Method: Manual / Mode: Online / X ________________________",
+        "group_id": "g12"
+      },
+      {
+        "detail": "Bottom-left note reads '+ 75.33' (overwritten final digit, possibly '8') signed 'M Crawford Riddick'; bottom-right note reads '356.33 - 325.- = over 31.33' (final digits overwritten, possibly '8'/'B'). Subtraction is internally consistent, but the notes cannot be reconciled to this standalone $43.00 receipt without the companion June 26, 2018 receipt(s) (possibly on sibling page 24).",
+        "kind": "handwritten_annotation",
+        "page": 23,
+        "quote": "+ 75.38 / 356.33 -325.- over 31.33",
+        "group_id": "g13"
+      },
+      {
+        "detail": "The Dutch Mill Catering credit card receipt is taped/placed over the middle of Great American Corp. Invoice GA20679, partially obscuring the vendor header, ship-to address, contract/terms, and line-item descriptions.",
+        "kind": "overlapped_document",
+        "page": 24,
+        "quote": "DUTCH MILL CATERING / INVOICE 20679 / SALE AMOUNT $281.00",
+        "group_id": "g14"
+      },
+      {
+        "detail": "The credit card merchant copy receipt shows an empty signature line (Entry Method: Manual, Mode: Online), and the invoice has only an unlabeled handwritten initial/mark on the lower-left edge.",
+        "kind": "missing_signature",
+        "page": 24,
+        "quote": "X _______ / MERCHANT COPY",
+        "group_id": "g14"
+      },
+      {
+        "detail": "Invoice 329560 is unsigned with blank Sign, Print Name, Gratuity, and Total lines, and was printed pre-delivery at 04/10/2018 02:52 AM CDT showing only a credit card pre-authorization (Pre-Auth #090656).",
+        "kind": "unsigned_invoice",
+        "page": 32,
+        "quote": "Gratuity: ____ Total: ____ Sign: ____ Print Name: ____",
+        "group_id": "g17"
+      },
+      {
+        "detail": "The stapled Dutch Mill Catering credit card receipt overlaps part of Great American Corp. Invoice GA20348, obscuring portions of the vendor header, ship-to contact name, and the quantity column on Line 1 (Griddle Breakfast). Line 1 quantity is mathematically implied as 35 ($419.65 / $11.99 = 35), matching the 35 disposable utensils on Line 4.",
+        "kind": "overlapped_document",
+        "page": 37,
+        "quote": "DUTCH MILL CATERING ... INVOICE 20348 ... SALE AMOUNT $573.40",
+        "group_id": "g19"
+      },
+      {
+        "detail": "The invoice is issued under Great American Corp. while the attached credit card receipt displays DBA/merchant name Dutch Mill Catering at the same street address (2335 Bladensburg Rd, Washington, DC 20018) and references Invoice 20348 for $573.40.",
+        "kind": "merchant_name_variance",
+        "page": 37,
+        "quote": "DUTCH MILL CATERING 2335 BLADENSBURG RD WASHINGTON, DC 20018",
+        "group_id": "g19"
+      },
+      {
+        "detail": "Page 42 is a pre-delivery Order Confirmation printed 01/05/2018 for delivery on 01/09/2018 showing a $325.00 Master Card deposit and an unpaid $38.49 Balance Due, with no signed delivery receipt or final invoice on this page.",
+        "kind": "missing_final_invoice_or_proof_of_delivery",
+        "page": 42,
+        "quote": "CONFIRMATION ... Printed: 01/05/2018 07:56 AM cST ... Deposit: 325.00 (Master Card) Balance Due: 38.49",
+        "group_id": "g21"
+      }
+    ]
+  },
+  {
+    "id": "H17",
+    "title": "10 - Change Order No. 10.pdf",
+    "category": "construction_change_order",
+    "pages": 37,
+    "archive_url": "https://archive.org/details/6445748-10-Change-Order-No-10-pdf",
+    "engine_mode": "multi_pass",
+    "status": "PASS",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "Page 1 leaves the header execution-date blank unfilled ('executed as of ________'), though Page 7 states execution 'as of the date set forth below its signature' and both signatures are dated 28-Nov-05 / 11/28/05.",
+        "kind": "clerical_blank_field",
+        "page": 1,
+        "quote": "This Change Order to Contract #229944 (\u201cChange Order\u201d) is executed as of ________",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Attachment R refers to 'transaction quantities listed below' without reprinting the fee/quantity table (presumably unchanged from the base Contract).",
+        "kind": "truncated_reference_table",
+        "page": 34,
+        "quote": "The transaction quantities listed below are for all transactions generated by the Agencies\u2019 transit application",
+        "group_id": "g1"
+      }
+    ]
+  },
+  {
+    "id": "H18",
+    "title": "12 - Change Order No. 12.pdf",
+    "category": "construction_change_order",
+    "pages": 36,
+    "archive_url": "https://archive.org/details/6446124-12-Change-Order-No-12-pdf",
+    "engine_mode": "multi_pass",
+    "status": "NEEDS_HUMAN",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "Header immediately above Table J (SNMP Collection Server and Software) states 'ITEM (I) PRICES EXPIRE EFFECTIVELY: 4-Sep-2005'. That is 87 days before the 11/30/05 Change Order execution date (p1) and 2 days before the earliest September 2005 signature (9/6/05, p10-11). It is also ambiguous whether 'ITEM (I)' refers to Table I (WSF Gate Adaption Kits) or is a typo for Table J.",
+        "kind": "pricing_expiry_and_label_ambiguity",
+        "page": 32,
+        "quote": "ITEM (I) PRICES EXPIRE EFFECTIVELY: 4-Sep-2005",
+        "group_id": "g1"
+      },
+      {
+        "detail": "King County's signature block is dated '7/2' with no year specified (confirmed via blind transcription b1), unlike all other 7 counterpart signatures which include the year (05 / 2005).",
+        "kind": "incomplete_signature_date",
+        "page": 6,
+        "quote": "Date: 7/2",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Under Exhibit 9, Section VIII 'ON-SITE MAINTENANCE' ('Monthly Cost per Unit'), item I (WSF Gate Adaptation Kit) is labeled 'COST PER EVENT, PER UNIT' at $480.91/$458.02/$436.21, conflicting with the section heading and with p30 \u00a72.0 (which assigns GAK to Depot Maintenance, not On-Site Maintenance). The tier-1 rate $480.91 also matches Depot Maintenance item A.2 (Stand Alone FTP).",
+        "kind": "schedule_classification_conflict",
+        "page": 34,
+        "quote": "WSF GATE ADAPTATION KIT (GAK) | COST PER EVENT, PER UNIT | $480.91",
+        "group_id": "g1"
+      },
+      {
+        "detail": "In Tier 1 ('15 or less'), G.1 Full Function CST is printed as $9,357 while the sum of G.2 Modularized CST modules i-ix ($4,362+$951+$1,058+$660+$1,692+$635) equals $9,358 (+$1 rounding variance). Tiers 2 ($8,911) and 3 ($8,487) reconcile with $0 difference.",
+        "kind": "minor_rounding_variance",
+        "page": 32,
+        "quote": "i. $4,362, iii. $951, iv. $1,058, vi. $660, viii. $1,692, ix. $635",
+        "group_id": "g1"
+      }
+    ]
+  },
+  {
+    "id": "H19",
+    "title": "RE 2000172305 Family Values Resource Institute June & May Invoice Balances Pdf",
+    "category": "grant_invoice_balances",
+    "pages": 32,
+    "archive_url": "https://archive.org/details/5975932-RE-2000172305-Family-Values-Resource-Institute",
+    "engine_mode": "multi_pass",
+    "status": "MISMATCH",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "The 32-page PDF is a raw binary/text dump of a Microsoft Outlook .msg (OLE Compound File, IPM.Note) email rather than a rendered email with attachments. Pages 1-10 and 17-32 contain MAPI/OLE binary metadata, and pages 11-16 contain UTF-16LE email body text interleaved with '#' characters.",
+        "kind": "format_artifact",
+        "page": 1,
+        "quote": "_#_#s#u#b#s#t#g#1#.#0#_#0#0#0#2#0#1#0#2",
+        "group_id": "g1"
+      },
+      {
+        "detail": "Vendor Barbara J Thomas states accounting informed her she made a mistake on the June invoice and requests decreasing the June reimbursement balance by $4,000.00 (from $27,051.21 to $23,051.21) because one of the $4,000.00 Auditor reimbursements was already received. Note typo '$4,000.000'.",
+        "kind": "self_reported_overbilling",
+        "page": 11,
+        "quote": "Please decrease the June reimbursement balance by $4,000. I am told that we have received one of the $4,000.000 reimbursement already.",
+        "group_id": "g1"
+      },
+      {
+        "detail": "The email thread states 'I am attaching proof of payment for the balance amounts in May and June' (Page 12) and 'Attached please find the following Proof of Payments' (Page 13), but no invoice or proof-of-payment attachments are present in this PDF (and Exchange header X-MS-Has-Attach on Page 8 is blank).",
+        "kind": "missing_attachments",
+        "page": 12,
+        "quote": "I am attaching proof of payment for the balance amounts in May and June as follows:",
+        "group_id": "g1"
+      }
+    ]
+  },
+  {
+    "id": "H20",
+    "title": "RE Supplemental Billing Summary Pdf",
+    "category": "supplemental_billing_summary",
+    "pages": 31,
+    "archive_url": "https://archive.org/details/5975999-RE-Supplemental-Billing-Summary-Pdf",
+    "engine_mode": "multi_pass",
+    "status": "PASS",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "The uploaded PDF is a raw binary Outlook .msg compound file dump rather than a rendered email with attachments. Text on pages 6\u20139 is readable between '#' / null characters, while pages 1\u20135 and 10\u201331 contain OLE metadata and compressed RTF/HTML stream fragments.",
+        "kind": "RAW_BINARY_MSG_EXPORT",
+        "page": 1,
+        "quote": "Root Entry / __nameid_version1.0 / __substg1.0_",
+        "group_id": "g1"
+      },
+      {
+        "detail": "The Feb 10, 2018 email states 'Attached is the summary of the supplemental billings', but no attachment file or backup invoices are rendered inside this PDF packet.",
+        "kind": "MISSING_ATTACHMENT",
+        "page": 7,
+        "quote": "Attached is the summary of the supplemental billings.",
+        "group_id": "g1"
+      },
+      {
+        "detail": "DCFS representative Jeanine M. LeBlanc explicitly requests verification of the health insurance amount for the Home Prenatal Care Nurse included in the July and August supplements; no verification documentation is present in the packet.",
+        "kind": "MISSING_BACKUP_VERIFICATION",
+        "page": 7,
+        "quote": "The July and August supplements contain health insurance for Home Prenatal Care Nurse. Please provide verification of the amount of this health insurance.",
+        "group_id": "g1"
+      }
+    ]
+  },
+  {
+    "id": "H21",
+    "title": "49 - Change Order No. 49.pdf",
+    "category": "construction_change_order",
+    "pages": 28,
+    "archive_url": "https://archive.org/details/6446220-49-Change-Order-No-49-pdf",
+    "engine_mode": "multi_pass",
+    "status": "PASS",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": []
+  },
+  {
+    "id": "H22",
+    "title": "Re March 2018 Invoice Pdf",
+    "category": "grant_reimbursement_invoice",
+    "pages": 25,
+    "archive_url": "https://archive.org/details/5975982-Re-March-2018-Invoice-Pdf",
+    "engine_mode": "multi_pass",
+    "status": "UNKNOWN",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "The entire 25-page PDF consists of raw binary/UTF-16 text extracted from a Microsoft Outlook .msg (OLE Compound File Format) email instead of a rendered document or invoice PDF.",
+        "kind": "corrupted_file_format",
+        "page": 1,
+        "quote": "Root Entry / __nameid_version1.0 / __substg1.0_00020102",
+        "group_id": "g1"
+      },
+      {
+        "detail": "The quoted email from Norman Shropshire states that the March 2018 Invoice is attached, but no invoice, line items, or dollar amounts appear anywhere in the 25-page packet.",
+        "kind": "missing_attachment",
+        "page": 8,
+        "quote": "Attached is a copy of the March 2018 Invoice for your record.",
+        "group_id": "g1"
+      }
+    ]
+  },
+  {
+    "id": "H23",
+    "title": "Invoice Number 22493601S Pdf",
+    "category": "vendor_invoice_packet",
+    "pages": 18,
+    "archive_url": "https://archive.org/details/5975922-Invoice-Number-22493601S-Pdf",
+    "engine_mode": "single_doc",
+    "status": "NEEDS_HUMAN",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "The provided document is an 18-page raw binary dump of an Outlook .msg file (Compound File Binary Format) rendered as text. No invoice, change order, or financial schedule is present.",
+        "kind": "corrupted_or_raw_binary_document",
+        "page": 1,
+        "quote": "###<################ #\u0871#",
+        "severity": "high"
+      },
+      {
+        "detail": "Email text on page 7 inquires about invoice number 22493601S ('January 2017 supplement') for contractor Caring to Love Ministries, but the invoice document itself is missing from the packet.",
+        "kind": "missing_invoice_document",
+        "page": 7,
+        "quote": "Has the January 2017 supplement (invoice number 22493601S) been processed for 2000224936 Caring to Love Ministries?",
+        "severity": "high"
+      }
+    ]
+  },
+  {
+    "id": "H24",
+    "title": "Maria Dolores Monthly Invoices",
+    "category": "monthly_vendor_invoices",
+    "pages": 11,
+    "archive_url": "https://archive.org/details/6491756-Maria-Dolores-Monthly-Invoices",
+    "engine_mode": "single_doc",
+    "status": "PASS",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": []
+  },
+  {
+    "id": "H25",
+    "title": "Re December Invoice Issues 1 20 2017",
+    "category": "disputed_invoice_packet",
+    "pages": 10,
+    "archive_url": "https://archive.org/details/5697369-Re-December-Invoice-Issues-1-20-2017",
+    "engine_mode": "single_doc",
+    "status": "MISSING_PAGE",
+    "groups": 1,
+    "dispute_amount": "",
+    "anomalies": [
+      {
+        "detail": "The document header indicates a 10-page packet ('Page 1 of 10' to 'Page 3 of 10'), but only pages 1 through 3 are present. Pages 4 through 10, which contain the revised invoice attachment ('AFCC Final December 2016 Invoice-Revised.pdf') and signed cover sheet, are missing.",
+        "kind": "missing_pages",
+        "page": 3,
+        "quote": "Page 3 of 10",
+        "severity": "high"
+      }
+    ]
+  }
+]
