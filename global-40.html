@@ -17,7 +17,8 @@
 <meta name="twitter:title" content="We didn't grade our own homework: 40 invoices across 7 countries">
 <meta name="twitter:description" content="0.00% Gated SFGR and 3/3 hidden ZUGFeRD XML + duplicate traps on an independent 7-country MIT invoice benchmark.">
 <meta name="twitter:image" content="https://n7ai.github.io/verify-payment-checks/cover.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"We didn't grade our own homework: Independent 40-Invoice Audit Across 7 Countries","description":"Blind evaluation of Verify Single-Doc on OneSmallIf's MIT 40-invoice multi-country benchmark (v1.3.0): 0/40 (0.00%) Gated SFGR, 3/3 hidden ZUGFeRD XML and duplicate traps caught, 10/11 native traps blocked, 0 crashes.","datePublished":"2027-01-01","author":{"@type":"Organization","name":"Number7 AI","url":"https://number7ai.com/"},"publisher":{"@type":"Organization","name":"Number7 AI","url":"https://number7ai.com/"},"image":"https://n7ai.github.io/verify-payment-checks/cover.png","mainEntityOfPage":"https://n7ai.github.io/verify-payment-checks/global-40.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"We didn't grade our own homework: Independent 40-Invoice Audit Across 7 Countries","description":"Blind evaluation of Verify on OneSmallIf's MIT 40-invoice multi-country benchmark (v1.3.0): 0/40 (0.00%) bad bills falsely cleared (Gated SFGR), 3/3 hidden ZUGFeRD XML and duplicate traps caught, 10/11 native traps blocked, 0 crashes.","datePublished":"2027-01-01","author":{"@type":"Organization","name":"Number7 AI","url":"https://number7ai.com/"},"publisher":{"@type":"Organization","name":"Number7 AI","url":"https://number7ai.com/"},"image":"https://n7ai.github.io/verify-payment-checks/cover.png","mainEntityOfPage":"https://n7ai.github.io/verify-payment-checks/global-40.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why do visual-only LLMs fail on German ZUGFeRD and French Factur-X invoices?","acceptedAnswer":{"@type":"Answer","text":"ZUGFeRD and Factur-X are hybrid PDF/A-3 files where humans and vision-only LLMs read the rendered PDF face while ERPs ingest an embedded XML file inside the PDF. If the hidden XML carries a tampered invoice number or total (Trap #22), visual-only LLMs miss it completely (0/3 across XML and duplicate traps). Verify extracts embedded PDF/A-3 XML safely and flags any PDF-vs-XML discrepancy."}},{"@type":"Question","name":"How did Verify perform on Luming Guo's independent 40-invoice MIT benchmark?","acceptedAnswer":{"@type":"Answer","text":"Run blindly on v1.3.0 using the repository's unmodified strict evaluator, Verify achieved 0/40 (0.00%) bad bills falsely cleared (Gated SFGR) compared to 3/40 (7.50%) for frontier single-document prompted LLMs, caught 3/3 hidden ZUGFeRD XML and cross-batch duplicate traps, matched 29/29 valid grand totals, and finished in 137.9 seconds (~3.4s avg) with 0 crashes."}},{"@type":"Question","name":"Does Verify also catch cross-batch duplicate invoices and penny math errors?","acceptedAnswer":{"@type":"Answer","text":"Yes. Verify blocked both cross-batch duplicate and conflicting-reuse traps (#38 and #39) via prior-invoice history checks and verified every line item, discount, tax, and zero-decimal JPY rounding check in an exact Decimal calculator rather than LLM mental math."}}]}</script>
 <style>
 *{box-sizing:border-box}
 body{margin:0;color:#102e39;font:16px/1.58 "Segoe UI",Arial,sans-serif;background:#f7f9f8}
@@ -184,6 +185,24 @@ footer{padding:16px 0 36px;font-size:14px;color:#55706b;border-top:1px solid #d7
     </div>
   </section>
 
+  <section>
+    <div class="card" style="padding:24px 26px">
+      <h2 style="font-size:22px;margin-bottom:14px">Frequently Asked Questions</h2>
+      <details open style="padding:10px 0;border-bottom:1px solid #e3eae8">
+        <summary style="font-weight:650;cursor:pointer;font-size:16px">Why do visual-only LLMs fail on German ZUGFeRD and French Factur-X invoices?</summary>
+        <p style="margin-top:8px;color:#48606b;font-size:15px">ZUGFeRD and Factur-X are hybrid PDF/A-3 files where humans and vision-only LLMs read the rendered PDF face while ERPs ingest an embedded XML file inside the same PDF. When the hidden XML carries a tampered invoice number or total (Trap #22), visual-only LLMs miss it completely. Verify extracts embedded PDF/A-3 XML safely and flags any PDF-vs-XML discrepancy before payment.</p>
+      </details>
+      <details style="padding:12px 0;border-bottom:1px solid #e3eae8">
+        <summary style="font-weight:650;cursor:pointer;font-size:16px">How did Verify score on this independent 40-invoice MIT benchmark?</summary>
+        <p style="margin-top:8px;color:#48606b;font-size:15px">Evaluated blindly on <code>v1.3.0</code> with the repository's unmodified strict scorer, Verify achieved <strong>0 / 40 (0.00%) bad bills falsely cleared</strong> (Gated SFGR) vs. <strong>3 / 40 (7.50%)</strong> for frontier prompted LLMs, caught <strong>3 / 3</strong> hidden ZUGFeRD XML &amp; cross-batch duplicate traps (visual LLMs: 0 / 3), matched <strong>29 / 29</strong> valid grand totals, and finished in <strong>137.9s (~3.4s avg)</strong> with 0 crashes.</p>
+      </details>
+      <details style="padding:12px 0">
+        <summary style="font-weight:650;cursor:pointer;font-size:16px">How does Verify integrate with existing ERPs or Excel ledgers?</summary>
+        <p style="margin-top:8px;color:#48606b;font-size:15px">Verify runs read-only outside your ERP with zero GL writes — auditing PDFs alongside rate cards or prior payment ledgers (Excel, CSV, or read-only ERP exports). See <a href="https://number7ai.com/solutions/supplier-invoice-verification/">supplier invoice verification on number7ai.com ↗</a>.</p>
+      </details>
+    </div>
+  </section>
+
   <section class="cta">
     <div>
       <h2>Test Verify blind on 10 of your own closed bills.</h2>
@@ -195,7 +214,7 @@ footer{padding:16px 0 36px;font-size:14px;color:#55706b;border-top:1px solid #d7
 
 <footer class="wrap row" style="flex-wrap:wrap">
   <span>Verify by Number7 AI · Credit: MIT benchmark corpus by Luming Guo / <a href="https://github.com/onesmallif/invoice-ocr-sheets-benchmark-40" target="_blank" rel="noopener noreferrer">OneSmallIf Software LLC ↗</a></span>
-  <span style="display:flex;gap:18px;flex-wrap:wrap"><a href="index.html">30 sample cases</a><a href="heavy-25.html">25 heavy packets</a><a href="public-100.html">100 public invoices</a><a href="https://github.com/n7ai/verify-payment-checks" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span>
+  <span style="display:flex;gap:18px;flex-wrap:wrap"><a href="index.html">30 sample cases</a><a href="heavy-25.html">25 heavy packets</a><a href="public-100.html">100 public invoices</a><a href="https://number7ai.com/solutions/supplier-invoice-verification/">Supplier verification ↗</a><a href="https://github.com/n7ai/verify-payment-checks" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span>
 </footer>
 </body>
 </html>

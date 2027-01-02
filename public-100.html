@@ -333,9 +333,9 @@ dialog button{position:fixed;top:16px;right:20px;background:#fff;color:#102e39;b
 
   <section class="limits" id="comparison">
     <h3>What happened when seven AI APIs checked 20 of these invoices?</h3>
-    <p>Verify flagged all 7 featured invoices and none of the 11 bills with no known error. It missed 2 additional timesheet discrepancies. On the same seven invoices, GPT-5.6-terra flagged five and Claude Opus 5.6 flagged four.</p>
-    <div style="overflow-x:auto"><table class="sum"><thead><tr><th scope="col">System</th><th scope="col">Featured (7)</th><th scope="col">Extra flags (2)</th><th scope="col">False alarms</th><th scope="col">No result of 20</th></tr></thead><tbody><tr><td>Verify</td><td>7</td><td>0</td><td>0 of 11</td><td>0</td></tr><tr><td>GPT-5.6-terra</td><td>5</td><td>0</td><td>0 of 11</td><td>1</td></tr><tr><td>Claude Opus 5.6</td><td>4</td><td>0</td><td>0 of 11</td><td>0</td></tr><tr><td>Claude Sonnet 5.6</td><td>3</td><td>0</td><td>0 of 11</td><td>0</td></tr><tr><td>Gemini 3.8 Flash</td><td>3</td><td>0</td><td>1 of 11</td><td>0</td></tr><tr><td>GPT-5.4</td><td>5</td><td>1</td><td>5 of 11</td><td>0</td></tr><tr><td>Qwen3-VL-235B</td><td>4</td><td>2</td><td>4 of 7</td><td>7</td></tr><tr><td>Gemini 4 Neon</td><td>3</td><td>0</td><td>0 of 5</td><td>11</td></tr></tbody></table></div>
-    <p>The first two columns count invoices flagged, even for the wrong reason. The extra files are timesheets 6301746 and 6301749, separate from the two clerical slips above. False alarms count only controls with usable answers. A failed run is never a clean bill. <a href="https://number7ai.com/research/raw-vlm-apis-vs-verify-public-foia/">Compare the answers with the documents</a></p>
+    <p>We tested <strong>20 real public government invoices</strong>: <strong>7 with invoice billing errors</strong>, <strong>2 with attached timesheet discrepancies</strong>, and <strong>11 clean bills</strong> (which should clear with zero alarms). Verify flagged all 7 invoice errors and raised 0 false alarms on the 11 clean bills. On the same 7 invoice errors, GPT-5.6-terra flagged 5 and Claude Opus 5.6 flagged 4.</p>
+    <div style="overflow-x:auto"><table class="sum"><thead><tr><th scope="col">System</th><th scope="col">Invoice errors caught (of 7)</th><th scope="col">Timesheet errors (of 2)</th><th scope="col">False alarms on clean bills</th><th scope="col">Failed / no answer (of 20)</th></tr></thead><tbody><tr><td><strong>Verify</strong></td><td><strong>7 / 7</strong></td><td>0 / 2</td><td><strong>0 / 11</strong></td><td><strong>0</strong></td></tr><tr><td>GPT-5.6-terra</td><td>5 / 7</td><td>0 / 2</td><td>0 / 11</td><td>1</td></tr><tr><td>Claude Opus 5.6</td><td>4 / 7</td><td>0 / 2</td><td>0 / 11</td><td>0</td></tr><tr><td>Claude Sonnet 5.6</td><td>3 / 7</td><td>0 / 2</td><td>0 / 11</td><td>0</td></tr><tr><td>Gemini 3.8 Flash</td><td>3 / 7</td><td>0 / 2</td><td>1 / 11</td><td>0</td></tr><tr><td>GPT-5.4</td><td>5 / 7*</td><td>1 / 2</td><td>5 / 11</td><td>0</td></tr><tr><td>Qwen3-VL-235B</td><td>4 / 7</td><td>2 / 2</td><td>4 / 7 (4 failed)</td><td>7</td></tr><tr><td>Gemini 4 Neon</td><td>3 / 7</td><td>0 / 2</td><td>0 / 5 (6 failed)</td><td>11</td></tr></tbody></table></div>
+    <p>*GPT-5.4 flagged 5 of the 7 invoice-error files, but pointed to unrelated lines on 2 of them. A failed run never counts as a clean bill. <a href="https://number7ai.com/research/raw-vlm-apis-vs-verify-public-foia/">Compare raw LLM APIs vs. Verify on public FOIA invoices ↗</a></p>
   </section>
 
   <section class="limits">
@@ -367,6 +367,9 @@ dialog button{position:fixed;top:16px;right:20px;background:#fff;color:#102e39;b
   <span>Verify by Number7 AI</span>
   <span style="display:flex;gap:18px;flex-wrap:wrap">
     <a href="./">30 sample cases</a>
+    <a href="global-40.html">40 global invoices</a>
+    <a href="heavy-25.html">25 heavy binders</a>
+    <a href="https://number7ai.com/solutions/supplier-invoice-verification/">Supplier verification ↗</a>
     <a href="https://github.com/n7ai/verify-payment-checks" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     <a href="https://number7ai.com/privacy/">Privacy ↗</a>
   </span>
