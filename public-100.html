@@ -83,7 +83,11 @@ table.sum td.num{font-variant-numeric:tabular-nums;font-weight:700;color:#b45309
 dialog{border:0;padding:16px;background:#0c2936eb;width:100vw;height:100vh;max-width:none;max-height:none}
 dialog img{max-width:96vw;max-height:90vh;display:block;margin:auto;border-radius:6px;background:#fff}
 dialog button{position:fixed;top:16px;right:20px;background:#fff;color:#102e39;border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer}
-@media(max-width:860px){.grid{grid-template-columns:1fr}.bar .wrap{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border:0;padding-left:0}}
+.subnav{display:none;background:#eff4f2;border-bottom:1px solid #d7e2df;padding:8px 0}
+.subnav .wrap{display:flex;gap:12px;overflow-x:auto;white-space:nowrap;font-size:13px}
+.subnav a{color:#102e39;font-weight:650;padding:3px 9px;border-radius:999px;background:#fff;border:1px solid #d4e0de}
+.subnav a.cur{background:#00755d;color:#fff;border-color:#00755d}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.bar .wrap{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border:0;padding-left:0}nav .hide-sm{display:none}.subnav{display:block}}
 @media(max-width:540px){.bar .wrap{grid-template-columns:1fr}.stat{padding:0;border:0}.card{padding:18px}}
 </style>
 </head>
@@ -92,11 +96,14 @@ dialog button{position:fixed;top:16px;right:20px;background:#fff;color:#102e39;b
   <nav class="wrap">
     <a class="brand" href="./">Number7 AI <b>Verify</b></a>
     <div class="row">
-      <a href="./">← 30 sample cases</a>
+      <a class="hide-sm" href="./">30 sample cases</a>
+      <a class="hide-sm" href="global-40.html">40 global invoices</a>
+      <a class="hide-sm" href="heavy-25.html">25 heavy binders</a>
       <a class="green" href="https://number7ai.com/48-hour-ugly-packet-test/?utm_source=verify-public-100&amp;utm_medium=referral">Book a free check ↗</a>
     </div>
   </nav>
 </header>
+<div class="subnav" aria-label="Benchmark pages"><div class="wrap"><a href="./">30 Cases</a><a class="cur" href="public-100.html">100 Public</a><a href="global-40.html">40 Global</a><a href="heavy-25.html">25 Heavy (758p)</a></div></div>
 
 <section class="hero">
   <div class="wrap">

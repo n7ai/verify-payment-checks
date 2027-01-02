@@ -77,8 +77,12 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
 .cta p{color:#cae3df;margin-top:8px;max-width:680px}
 .cta a{flex-shrink:0}
 footer{padding:16px 0 36px;font-size:14px;color:#55706b;border-top:1px solid #d7e2df}
+.subnav{display:none;background:#eff4f2;border-bottom:1px solid #d7e2df;padding:8px 0}
+.subnav .wrap{display:flex;gap:12px;overflow-x:auto;white-space:nowrap;font-size:13px}
+.subnav a{color:#102e39;font-weight:650;padding:3px 9px;border-radius:999px;background:#fff;border:1px solid #d4e0de}
+.subnav a.cur{background:#00755d;color:#fff;border-color:#00755d}
 @media(max-width:900px){.bar .wrap{grid-template-columns:repeat(2,1fr);gap:16px}.stat{padding:0;border:0}.grid3{grid-template-columns:1fr}.cta{display:block}.cta a{margin-top:16px}}
-@media(max-width:680px){nav .hide-sm{display:none}.hero{padding:36px 0 32px}th,td{padding:10px 11px;font-size:13.5px}}
+@media(max-width:680px){nav .hide-sm{display:none}.subnav{display:block}.hero{padding:36px 0 32px}th,td{padding:10px 11px;font-size:13.5px}}
 </style>
 </head>
 <body>
@@ -93,12 +97,13 @@ footer{padding:16px 0 36px;font-size:14px;color:#55706b;border-top:1px solid #d7
     </div>
   </nav>
 </header>
+<div class="subnav" aria-label="Benchmark pages"><div class="wrap"><a href="./">30 Cases</a><a href="public-100.html">100 Public</a><a class="cur" href="global-40.html">40 Global</a><a href="heavy-25.html">25 Heavy (758p)</a></div></div>
 
 <div class="hero">
   <div class="wrap">
     <small>Independent Third-Party Benchmark · 7 Countries · MIT Corpus</small>
-    <h1>We didn't grade our own homework.<br><span>0.00% silent false-greens</span> across 40 global invoices.</h1>
-    <p>We ran <strong>Verify Single-Doc (Auto)</strong> blindly against Luming Guo's independent, MIT-licensed 40-invoice accounting torture test (US, UK, AU, CA, Germany ZUGFeRD, France Factur-X, and Japan QIS) — scored with the repo's own unmodified strict evaluator.</p>
+    <h1>We didn't grade our own homework.<br><span>0 of 40 bad bills falsely cleared</span> across 7 countries.</h1>
+    <p>We ran <strong>Verify</strong> blindly against Luming Guo's independent, MIT-licensed 40-invoice accounting torture test (US, UK, AU, CA, Germany ZUGFeRD, France Factur-X, and Japan QIS) — scored with the repo's own unmodified strict evaluator (0.00% Gated SFGR).</p>
     <div class="meta">
       <span>Corpus: <a href="https://github.com/onesmallif/invoice-ocr-sheets-benchmark-40" target="_blank" rel="noopener noreferrer">onesmallif/invoice-ocr-sheets-benchmark-40 (v1.3.0) ↗</a></span>
       <span>·</span>
@@ -109,9 +114,9 @@ footer{padding:16px 0 36px;font-size:14px;color:#55706b;border-top:1px solid #d7
 
 <div class="bar">
   <div class="wrap">
-    <div class="stat"><strong>0 / 40 (0.00%)</strong><p>Gated Silent False-Green Rate (vs. 7.50% for frontier visual LLMs)</p></div>
+    <div class="stat"><strong>0 / 40 (0.00%)</strong><p>Bad bills falsely cleared (Gated SFGR — vs. 7.50% for frontier visual LLMs)</p></div>
     <div class="stat"><strong>3 / 3 (100%)</strong><p>Hidden ZUGFeRD XML &amp; cross-batch duplicate traps caught (LLMs: 0 / 3)</p></div>
-    <div class="stat"><strong>10 / 11 Native</strong><p>11 / 11 gated traps blocked · 29 / 29 valid grand totals exact</p></div>
+    <div class="stat"><strong>11 / 11 Blocked</strong><p>10/11 pre-gate · 11/11 gated traps stopped · 29/29 valid totals exact</p></div>
     <div class="stat"><strong>~3.4s avg · 0 err</strong><p>137.9s total for all 40 PDFs (44 pages) across 4 workers</p></div>
   </div>
 </div>
@@ -119,18 +124,18 @@ footer{padding:16px 0 36px;font-size:14px;color:#55706b;border-top:1px solid #d7
 <main class="wrap">
   <section>
     <h2>Scoreboard vs. Frontier Prompted LLMs</h2>
-    <p class="lead">Single-prompt vision models read clean US PDFs well, yet every visual-only LLM baseline in the repository stopped at <strong>7.50% silent errors (3 / 40)</strong> because they cannot inspect embedded PDF/A-3 XML attachments or check prior batch rows.</p>
+    <p class="lead">Single-prompt vision models read clean US PDFs well, yet every visual-only LLM baseline in the repository falsely cleared <strong>7.50% of invoices (3 / 40)</strong> because they cannot inspect embedded PDF/A-3 XML attachments or check prior batch rows.</p>
     <div class="card">
       <table>
         <thead>
           <tr>
             <th>What a Finance Team Needs to Know</th>
-            <th class="num">Verify Single-Doc (Auto)</th>
+            <th class="num">Verify (Auto)</th>
             <th class="num">Frontier Prompted LLMs*</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td>Silent False-Green Rate (Gated SFGR)</td><td class="num win">0 / 40 (0.00%)</td><td class="num miss">3 / 40 (7.50%)</td></tr>
+          <tr><td>Bad Bills Falsely Cleared (Gated SFGR)</td><td class="num win">0 / 40 (0.00%)</td><td class="num miss">3 / 40 (7.50%)</td></tr>
           <tr><td>Hidden XML + Cross-Batch Traps (#22, #38, #39)</td><td class="num win">3 / 3 (100%)</td><td class="num miss">0 / 3 (0%)</td></tr>
           <tr><td>Total Accounting Traps Blocked (/11)</td><td class="num win">10 / 11 Native · 11 / 11 Gated</td><td class="num">8 / 11</td></tr>
           <tr><td>Valid Invoices — Full Exact Match (/29)</td><td class="num">27 / 29 <span style="font-weight:400;color:#55706b">(29/29 totals)</span></td><td class="num">28–29 / 29</td></tr>
@@ -163,7 +168,7 @@ footer{padding:16px 0 36px;font-size:14px;color:#55706b;border-top:1px solid #d7
         <span class="tag">Traps #33, #35–#37 · Exact Math</span>
         <h3>Penny, Half-Yen &amp; Dropped Lines</h3>
         <p>A <code>$0.01</code> line or grand-total error, a missing line item, or a <code>0.5 JPY</code> zero-decimal precision violation that slips past mental math.</p>
-        <div class="vs"><span class="win">Verify:</span> Proved every line &amp; total in its exact AST Decimal calculator.<br><span class="miss">Visual LLMs:</span> Prone to mental-math drift.</div>
+        <div class="vs"><span class="win">Verify:</span> Proved every line &amp; total in its exact Decimal calculator.<br><span class="miss">Visual LLMs:</span> Prone to mental-math drift.</div>
       </div>
     </div>
   </section>
