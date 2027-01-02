@@ -2,7 +2,7 @@
 
 Most invoice-AI demos run on clean, single-page PDFs. Real enterprise accounts payable and construction billing arrive as **10-to-59-page binders** containing mixed invoices, change-order schedules, redacted scans, rotated expenditure sheets, and raw email dumps.
 
-To test **Verify by Number7 AI** on heavyweight multi-page documents with **zero private customer data**, we downloaded **25 real public-sector FOIA binders and construction change orders (758 total pages, 10–59 pages per PDF)** permanently hosted on the Internet Archive and ran them through Verify's unified two-engine router (`<= 24 pages` via Verify Single-Doc `auto`; `> 24 pages` via Verify Full Multi-Pass Engine `auto`).
+To test **Verify by Number7 AI** on heavyweight multi-page documents with **zero private customer data**, we downloaded **25 real public-sector FOIA binders and construction change orders (758 total pages, 10–59 pages per PDF)** permanently hosted on the Internet Archive and ran them blindly through Verify's multi-page auditing workflow.
 
 - **Interactive Visual Report (with cropped `#page=N` proofs):** [heavy-25.html](https://n7ai.github.io/verify-payment-checks/heavy-25.html)
 - **Full Research Article:** [number7ai.com/research/heavyweight-25-packet-758-page-foia-audit/](https://number7ai.com/research/heavyweight-25-packet-758-page-foia-audit/)
@@ -16,7 +16,7 @@ To test **Verify by Number7 AI** on heavyweight multi-page documents with **zero
 |:---|---:|
 | **Public PDFs audited** | **25 binders** (10–59 pages each) |
 | **Total pages audited** | **758 pages** |
-| **Auto-split document groups** | **110 groups** (16 multi-pass · 9 single-doc) |
+| **Auto-split document groups** | **110 groups** |
 | **Processing crashes** | **0 / 25** (including FOIA redactions & raw `.msg` binary dumps) |
 | **Verdict distribution** | `11 PASS` · `4 MISMATCH` · `5 NEEDS_HUMAN` · `4 MISSING_PAGE` · `1 UNKNOWN` (corrupted Exchange binary dump `H22`) |
 
