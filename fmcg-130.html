@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>56.8% of FMCG POD Deductions Leak Before Dispatch: 130-Shipment Real-World Audit · Verify by Number7 AI</title>
+<meta name="description" content="Anonymized audit of 172 raw files (130 unique retail & modern-trade shipments, 740 pages, 203 invoice cases across 14 channels): 56.8% of dispute value started pre-dispatch, only 31.5% auto-closed cleanly, and Verify captured 5.6x more verified dispute value than legacy OCR with 0 crashes.">
+<link rel="canonical" href="https://n7ai.github.io/verify-payment-checks/fmcg-130.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2300755d'/%3E%3Cpath d='M9 9l7 15 7-15' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Verify by Number7 AI">
+<meta property="og:url" content="https://n7ai.github.io/verify-payment-checks/fmcg-130.html">
+<meta property="og:title" content="56.8% of FMCG POD Deductions Leak Before Dispatch (130-Shipment Audit)">
+<meta property="og:description" content="Across 130 real anonymized modern-trade & quick-commerce shipments (740 pages, 203 invoice cases): 56.8% of rupee leakage started before dispatch, only 31.5% auto-closed cleanly, and Verify captured 5.6x more verified dispute value than legacy OCR.">
+<meta property="og:image" content="https://n7ai.github.io/verify-payment-checks/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="56.8% of FMCG POD Deductions Leak Before Dispatch (130-Shipment Audit)">
+<meta name="twitter:description" content="130 real anonymized retail delivery packets (740 pages, 203 invoice cases): 56.8% pre-dispatch leakage, 31.5% clean auto-close, 5.6x vs legacy OCR, 0 crashes.">
+<meta name="twitter:image" content="https://n7ai.github.io/verify-payment-checks/cover.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"56.8% of FMCG POD Deductions Leak Before Dispatch: 130-Shipment Real-World Audit","description":"Anonymized real-world audit of 172 raw files (130 unique shipments, 740 pages, 203 invoice cases across 14 modern-trade and e-commerce channels): ₹7,15,985 verified dispute value (5.6x vs legacy OCR), 56.8% pre-dispatch leakage, 31.5% clean auto-close, 0 crashes.","datePublished":"2027-01-02","author":{"@type":"Organization","name":"Number7 AI","url":"https://number7ai.com/"},"publisher":{"@type":"Organization","name":"Number7 AI","url":"https://number7ai.com/"},"image":"https://n7ai.github.io/verify-payment-checks/cover.png","mainEntityOfPage":"https://n7ai.github.io/verify-payment-checks/fmcg-130.html"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Where do most FMCG and modern-trade POD deductions actually originate?","acceptedAnswer":{"@type":"Answer","text":"Across 130 anonymized real-world retail shipments (740 pages, 203 invoice cases across 14 channels), actual transit damage accounted for only 11.1% (₹79,262) and short supply only 5.6% (₹40,052). Over 56.8% (₹4,06,684 of ₹7,15,985) originated before the truck left the depot due to wrong/double MRP batches (30.3%) and No-PO, ASN, or UPC master-data mismatches (26.5%)."}},{"@type":"Question","name":"Why does legacy OCR miss most FMCG POD dispute value?","acceptedAnswer":{"@type":"Answer","text":"Legacy OCR surfaced only ₹1,27,273 in dispute value on the same 130-shipment corpus because it missed handwritten remarks and smeared single-invoice exceptions across multi-invoice bundles (for example, applying one cancelled invoice across all 9 invoices on a shared LR). Verify isolated every disputed line to its exact invoice and tax-inclusive rupee amount — capturing 5.6x more verified dispute value (₹7,15,985) with zero hallucinated amounts when pricing is absent."}},{"@type":"Question","name":"What percentage of real-world modern-trade PODs can be cleanly auto-closed?","acceptedAnswer":{"@type":"Answer","text":"Only 31.5% (64 of 203 invoice cases) carried clean, unconditional buyer stock acknowledgement. The remaining 68.5% split into actionable queues: 26.6% SRN/dispute queries, 19.2% human-review holds (such as 'Qty Not Verified' stamps or blank signature boxes), 9.9% security-gate-only stamps mistaken for GRN proof, 5.4% full Returns to Origin, and 5.4% LR-only PODs."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#102e39;font:16px/1.58 "Segoe UI",Arial,sans-serif;background:#f7f9f8}
+a{color:#006c58;text-decoration:none;font-weight:650}
+a:hover{text-decoration:underline}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{letter-spacing:-.035em;line-height:1.14}
+small,.tag{font:600 12px/1.4 Consolas,monospace;letter-spacing:.08em;text-transform:uppercase}
+small{color:#00735d}
+.wrap{width:min(1140px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid #d7e2df}
+nav,.row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+nav{height:72px}
+.brand{font-size:20px;font-weight:750;letter-spacing:-.045em;display:flex;align-items:center;gap:10px;color:#102e39}
+.brand b{border-left:1px solid #cad6d7;padding-left:10px;color:#00765c}
+nav a{font-size:15px}
+.green,.white{display:inline-block;padding:11px 18px;background:#00755d;border-radius:8px;color:#fff;font-weight:650}
+.green:hover,.white:hover{text-decoration:none;box-shadow:inset 0 0 0 2px #5be0b1}
+.white{background:#fff;color:#143641}
+.subnav{display:block;background:#eff4f2;border-bottom:1px solid #d7e2df;padding:10px 0}
+.subnav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.subnav .pills{display:flex;align-items:center;gap:8px;overflow-x:auto;white-space:nowrap;font-size:13.5px}
+.subnav .lbl{font:700 11.5px/1 Consolas,monospace;letter-spacing:.07em;text-transform:uppercase;color:#47635e;margin-right:2px}
+.subnav .pills a{color:#102e39;font-weight:650;padding:5px 12px;border-radius:999px;background:#fff;border:1px solid #ccd9d7}
+.subnav .pills a:hover{text-decoration:none;border-color:#00755d;color:#006c58}
+.subnav .pills a.cur{background:#0c2936;color:#fff;border-color:#0c2936}
+.subnav .xlinks{display:flex;align-items:center;gap:14px;font-size:13px;white-space:nowrap}
+.subnav .xlinks a{color:#3d5857;font-weight:600}
+.hero{background:radial-gradient(ellipse at 85% 65%,#164f50,transparent 55%),#0c2936;color:#fff;padding:50px 0 46px}
+.hero small{color:#73e8b9}
+.hero small:before{content:'';display:inline-block;background:currentColor;width:22px;height:3px;vertical-align:middle;margin-right:10px}
+.hero h1{font-size:clamp(32px,4.4vw,54px);margin:16px 0 18px;max-width:920px}
+.hero h1 span{color:#7ce9bf}
+.hero p{color:#d4e4e8;font-size:18px;max-width:800px}
+.hero .meta{margin-top:20px;display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:#a3efd5}
+.hero .meta a{color:#7ce9bf}
+.bar{background:#fff;border-bottom:1px solid #d7e2df}
+.bar .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-block:22px}
+.stat{padding:0 5%;border-left:1px solid #d7e2df}
+.stat:first-child{padding-left:0;border:0}
+.stat strong{display:block;font-size:24px;letter-spacing:-.03em;color:#0c2936}
+.stat p{font-size:13.5px;color:#48606b;margin-top:4px}
+main{padding:44px 0 28px}
+section{margin-bottom:44px}
+h2{font-size:clamp(24px,2.8vw,34px);margin-bottom:12px}
+p.lead{color:#48606b;font-size:16.5px;max-width:820px;margin-bottom:20px}
+.card{background:#fff;border:1px solid #d4e0de;border-radius:14px;padding:24px 26px;box-shadow:0 8px 24px #12352c06}
+.bars{display:grid;gap:14px}
+.brow{display:grid;grid-template-columns:240px 1fr 150px;align-items:center;gap:14px;font-size:14.5px}
+.btrack{background:#e7efed;border-radius:8px;height:18px;overflow:hidden}
+.bfill{height:100%;border-radius:8px;background:#00755d}
+.bfill.warn{background:#b45309}
+.bfill.dark{background:#0c2936}
+.bfill.muted{background:#64748b}
+.bval{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;color:#102e39;white-space:nowrap}
+.callout{margin-top:20px;background:#e9f7f0;border-left:4px solid #00755d;border-radius:10px;padding:16px 20px;color:#15463c;font-size:15px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stage{background:#fff;border:1px solid #d4e0de;border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.stage .tag{background:#dff6ee;color:#096750;padding:4px 8px;border-radius:5px;width:fit-content;font-size:11px}
+.stage strong.amt{font-size:22px;color:#0c2936;letter-spacing:-.03em}
+.stage ul{margin:6px 0 0;padding-left:18px;color:#48606b;font-size:14px}
+.stage li{margin:4px 0}
+.stage .owner{margin-top:auto;padding-top:10px;border-top:1px solid #e3eae8;font-size:12.5px;color:#3d5857;font-weight:650}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.box{background:#fff;border:1px solid #d4e0de;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.box .tag{background:#eff4f2;color:#3d5857;padding:4px 8px;border-radius:5px;width:fit-content;font-size:11px}
+.box h3{font-size:18.5px}
+.box p{font-size:14.5px;color:#48606b}
+.vsbox{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:20px}
+.vs-card{border-radius:14px;padding:24px;border:1px solid #d4e0de;background:#fff}
+.vs-card.win{background:#0c2936;color:#fff;border-color:#0c2936}
+.vs-card.win p,.vs-card.win li{color:#d4e4e8}
+.vs-card .big{font-size:36px;font-weight:800;letter-spacing:-.04em;margin:8px 0}
+.vs-card.win .big{color:#7ce9bf}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{padding:12px 15px;text-align:left;border-bottom:1px solid #e3eae8;vertical-align:top}
+th{background:#eff4f2;font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:#3d5857}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.priv{background:#fff8eb;border:1px solid #edd6a7;border-left:4px solid #b46915;border-radius:12px;padding:18px 22px;color:#543a15;font-size:14.5px}
+.cta{border-radius:16px;background:#0d303e;padding:32px;margin:28px 0;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.cta p{color:#cae3df;margin-top:8px;max-width:680px}
+.cta a{flex-shrink:0}
+footer{padding:16px 0 36px;font-size:14px;color:#55706b;border-top:1px solid #d7e2df}
+@media(max-width:960px){.bar .wrap,.grid4{grid-template-columns:repeat(2,1fr);gap:16px}.stat{padding:0;border:0}.grid3,.vsbox{grid-template-columns:1fr}.brow{grid-template-columns:1fr;gap:6px}.bval{text-align:left}.subnav .xlinks{display:none}.cta{display:block}.cta a{margin-top:16px}}
+@media(max-width:680px){nav .hide-sm{display:none}.hero{padding:36px 0 32px}.grid4{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="https://number7ai.com/?utm_source=verify-fmcg-130&amp;utm_medium=referral&amp;utm_campaign=header">Number7 AI <b>Verify</b></a>
+    <div class="row">
+      <a class="hide-sm" href="https://number7ai.com/?utm_source=verify-fmcg-130&amp;utm_medium=referral&amp;utm_campaign=nav">Product &amp; Pricing ↗</a>
+      <a class="hide-sm" href="buyer-brief.pdf">1-Page Brief (PDF)</a>
+      <a class="green" href="https://number7ai.com/48-hour-ugly-packet-test/?utm_source=verify-fmcg-130&amp;utm_medium=referral">Book a free check ↗</a>
+    </div>
+  </nav>
+</header>
+<div class="subnav" aria-label="Public proof benchmarks"><div class="wrap"><div class="pills"><span class="lbl">Proofs:</span><a href="./">30 Sample Cases</a><a href="public-100.html">100 Government Bills</a><a href="global-40.html">40 Global Invoices</a><a href="heavy-25.html">25 Multi-Page Binders (758p)</a><a class="cur" href="fmcg-130.html">130 Retail PODs (Anonymized)</a></div><div class="xlinks"><a href="https://number7ai.com/tools/mixed-invoice-pdf-splitter/?utm_source=verify-fmcg-130&amp;utm_medium=referral">Free PDF Splitter ↗</a><a href="https://number7ai.com/security/?utm_source=verify-fmcg-130&amp;utm_medium=referral">Security &amp; NDA ↗</a></div></div></div>
+
+<div class="hero">
+  <div class="wrap">
+    <small>Anonymized FMCG &amp; Modern-Trade Field Audit · 130 Shipments · 740 Pages</small>
+    <h1><span>56.8% of POD deduction value</span> leaked before the truck even left the depot.</h1>
+    <p>An anonymized operational audit of <strong>172 raw files (130 unique shipments · 740 pages · 203 invoice cases)</strong> across <strong>14 modern-trade &amp; quick-commerce retail channels</strong> — exposing why legacy OCR misses 82% of real dispute value and why only 31.5% of retail PODs can be cleanly auto-closed.</p>
+    <div class="meta">
+      <span>Raw client documents, brand names, retail chains &amp; invoice IDs are strictly private and omitted.</span>
+      <span>·</span>
+      <span><a href="https://number7ai.com/solutions/quick-commerce-short-grn-recovery/?utm_source=verify-fmcg-130&amp;utm_medium=referral">Short-GRN Recovery Solution ↗</a></span>
+    </div>
+  </div>
+</div>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="stat"><strong>₹7,15,985</strong><p>Verified dispute value isolated across 25 valued bills (+4 qty-only)</p></div>
+    <div class="stat"><strong>56.8% Pre-Dispatch</strong><p>₹4,06,684 caused by wrong/double MRP &amp; No-PO/ASN before dispatch</p></div>
+    <div class="stat"><strong>31.5% Auto-Close</strong><p>Only 64 / 203 invoice cases carried clean receiving proof</p></div>
+    <div class="stat"><strong>5.6× vs. Legacy OCR</strong><p>130 / 130 packets completed · 0 crashes · 0 hallucinated ₹ values</p></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section>
+    <h2>1. Where the ₹7,15,985 Dispute Value Actually Came From</h2>
+    <p class="lead">Most supply-chain teams assume POD deductions are caused by transporter damage or pilferage. In real-world modern-trade shipments, transit damage was only <strong>11.1%</strong> and short supply was only <strong>5.6%</strong>.</p>
+    <div class="card">
+      <div class="bars">
+        <div class="brow"><span><strong>MRP / Price Mismatch</strong> (6 inv)</span><div class="btrack"><div class="bfill warn" style="width:100%"></div></div><span class="bval">₹2,16,611 (30.3%)</span></div>
+        <div class="brow"><span><strong>No PO / ASN / UPC Mismatch</strong> (3 inv)</span><div class="btrack"><div class="bfill warn" style="width:87.7%"></div></div><span class="bval">₹1,90,073 (26.5%)</span></div>
+        <div class="brow"><span><strong>Full Invoice Cancelled / RTO</strong> (5 inv)</span><div class="btrack"><div class="bfill dark" style="width:83.2%"></div></div><span class="bval">₹1,80,167 (25.2%)</span></div>
+        <div class="brow"><span><strong>Transit Damage</strong> (7 inv)</span><div class="btrack"><div class="bfill" style="width:36.6%"></div></div><span class="bval">₹79,262 (11.1%)</span></div>
+        <div class="brow"><span><strong>Short Supply / Unloading Gap</strong> (3 inv)</span><div class="btrack"><div class="bfill" style="width:18.5%"></div></div><span class="bval">₹40,052 (5.6%)</span></div>
+        <div class="brow"><span><strong>Partial Return (Other)</strong> (1 inv)</span><div class="btrack"><div class="bfill muted" style="width:4.5%"></div></div><span class="bval">₹9,820 (1.4%)</span></div>
+      </div>
+      <div class="callout">
+        <strong>The #1 CFO Takeaway:</strong> <strong>₹4,06,684 (56.8%)</strong> leaked <em>before the truck left the warehouse</em> (wrong/double MRP batches, unapproved SKUs shipped without an active PO, and unscannable UPC/ASN master-data mismatches). In those cases, <strong>the transporter is not liable</strong> — Finance must route the root cause to Sales &amp; Master Data immediately instead of arguing with carriers weeks later.
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. Legacy OCR (₹1.27L) vs. Verify (₹7.16L — 5.6× More Verified Value)</h2>
+    <p class="lead">Standard OCR extracts text from individual pages without understanding which exception note belongs to which invoice inside a 30-page multi-invoice truck bundle.</p>
+    <div class="vsbox">
+      <div class="vs-card">
+        <small style="color:#a14217">Legacy OCR Reconciliation</small>
+        <div class="big" style="color:#a14217">₹1,27,273</div>
+        <p>Missed most handwritten returns and shortages, while <strong>smearing</strong> single-bill exceptions across entire bundles — turning one ₹5,653 discrepancy note into a ₹45,000 phantom error across 8 invoices, and smearing one cancelled invoice across all 9 bills on a shared LR.</p>
+      </div>
+      <div class="vs-card win">
+        <small style="color:#73e8b9">Verify by Number7 AI</small>
+        <div class="big">₹7,15,985</div>
+        <p><strong>5.6× more verified dispute value</strong> across the exact same 130 shipments (0 crashes, 349 exact Decimal proofs). Isolated every exception to its exact invoice and tax-inclusive rupee value — and when multi-SKU pricing was missing from a slip, captured the exact dispute <em>quantity</em> and refused to guess a rupee amount.</p>
+      </div>
+    </div>
+    <div class="grid3">
+      <div class="box">
+        <span class="tag">29-Page Bundle · 9 Shared-LR Bills</span>
+        <h3>Multi-Invoice Smearing Stopped</h3>
+        <p>One shared LR carried 126 boxes across 9 invoices. A handwritten unloading remark on page 2 cancelled 5 boxes on <em>one</em> specific bill (₹56,841). Legacy OCR smeared Return to Origin across all 9 bills; Verify isolated the exact 1 cancelled invoice.</p>
+      </div>
+      <div class="box">
+        <span class="tag">30-Page Bundle · Buried GDN Slips</span>
+        <h3>Buried Notes on Pages 17–18</h3>
+        <p>Inside a 30-page scan of 5 invoices, two separate Goods Discrepancy Notes (₹5,653 and ₹194) sat buried on pages 17–18 with a pre-invoice stamp date conflict. Verify matched each GDN to its exact invoice instead of smearing across all bills.</p>
+      </div>
+      <div class="box">
+        <span class="tag">Multi-SKU Unloading Shortfall</span>
+        <h3>Zero Hallucinated Rupee Values</h3>
+        <p>On a single-SKU 37-case shipment with 36 unloaded, Verify proved the exact 1-case shortfall (₹8,485.80). On a multi-SKU 374-carton shipment missing a SKU-level breakdown, Verify logged exact dispute quantity (2 cases) and refused to invent a rupee figure.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. The 4-Stage POD Lifecycle &amp; Hidden Document Chaos</h2>
+    <p class="lead">Across 172 raw files submitted by transporters and depots, document chaos itself was half the operational bottleneck.</p>
+    <div class="grid4">
+      <div class="stage">
+        <span class="tag">Stage 1 · Pre-Dispatch</span>
+        <strong class="amt">₹4.07L (56.8%)</strong>
+        <ul><li>Double / wrong MRP batches</li><li>Unapproved SKU (No PO)</li><li>Not in ASN / bad UPC</li></ul>
+        <div class="owner">Owner: Sales / Master Data</div>
+      </div>
+      <div class="stage">
+        <span class="tag">Stage 2 · Transit &amp; Unload</span>
+        <strong class="amt">₹1.19L (16.7%)</strong>
+        <ul><li>Damaged / wet cartons</li><li>Short unloaded boxes</li><li>Cross-PO count mix-ups</li></ul>
+        <div class="owner">Owner: Transporter (Debit Note)</div>
+      </div>
+      <div class="stage">
+        <span class="tag">Stage 3 · Buyer Receiving</span>
+        <strong class="amt">₹1.90L + 34 Holds</strong>
+        <ul><li>Full Cancel / RTO (5 inv)</li><li>Security gate-only stamps (20)</li><li>"Qty Not Verified" / blank boxes</li></ul>
+        <div class="owner">Owner: Buyer Inbound / GRN</div>
+      </div>
+      <div class="stage">
+        <span class="tag">Stage 4 · Upload Chaos</span>
+        <strong class="amt">0 Crashes</strong>
+        <ul><li><strong>58.6%</strong> rotated pages (434/740)</li><li><strong>24.4%</strong> exact duplicate files (42/172)</li><li><strong>16.2%</strong> split LRs missing sibling bills (21)</li></ul>
+        <div class="owner">Solved automatically by Verify</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>4. Why 68.5% of Modern-Trade PODs Cannot Be Blindly Auto-Closed</h2>
+    <p class="lead">Every retail channel archetype fails in a distinct operational way — which is why blanket OCR auto-posting leaks cash quietly every month.</p>
+    <div class="card" style="padding:0;overflow:hidden;margin-bottom:18px">
+      <table>
+        <thead><tr><th>Anonymized Channel Archetype</th><th>Dominant Real-World Failure Pattern</th><th>Why Naive OCR Misses It</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Value Supermarket Chain</strong></td><td>Zero tolerance on double/wrong MRP or damaged cartons — triggers instant full-bill rejection in the same vehicle.</td><td>Reads printed invoice total while missing handwritten gate-return note.</td></tr>
+          <tr><td><strong>B2B Wholesale Platform</strong></td><td>Large single-line "No PO" returns (up to ₹1.68L on one SKU) + structured inward stamps with blank receiver signature &amp; qty.</td><td>Sees an official stamp graphic and marks the bill "Received" despite blank fields.</td></tr>
+          <tr><td><strong>Wholesale Cash &amp; Carry</strong></td><td>Warehouse security systematically stamps the <strong>Gate INWARD</strong> seal inside the <strong>GRN</strong> box on tax invoices (9 of 13 gate-only).</td><td>Mistakes vehicle-entry gate stamps for stock-receiving confirmation.</td></tr>
+          <tr><td><strong>Omnichannel Beauty Retail</strong></td><td>Stamps clean-looking receiving seals while writing <strong>"Qty Not Verified"</strong> underneath — leaving deduction risk open for weeks.</td><td>Matches stamp presence and ignores the conditional disclaimer text.</td></tr>
+          <tr><td><strong>E-Commerce &amp; Hypermarket Chains</strong></td><td>Requires separate portal EPOD attachments or buries Goods Discrepancy Notes on pp.17–18 of 30-page multi-invoice PDFs.</td><td>Smears buried GDN notes across unrelated sibling invoices in the same scan.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card" style="padding:0;overflow:hidden">
+      <table>
+        <thead><tr><th>Operational Queue Across 203 Invoice Cases</th><th class="num">Cases</th><th class="num">Share</th><th>Action for Finance &amp; Ops</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Clean Received (Auto-Close Eligible)</strong></td><td class="num">64</td><td class="num">31.5%</td><td>Straight-through closure — unconditional buyer stock acknowledgement verified.</td></tr>
+          <tr><td><strong>Dispute / Unpunched SRN Queue</strong></td><td class="num">54</td><td class="num">26.6%</td><td>Verified shortage, damage, MRP, or No-PO dispute with exact page citations.</td></tr>
+          <tr><td><strong>Needs Human Review</strong></td><td class="num">39</td><td class="num">19.2%</td><td>"Qty Not Verified" stamps, blank signature/qty boxes, or missing internal pages.</td></tr>
+          <tr><td><strong>Pending — Security Gate Stamp Only</strong></td><td class="num">20</td><td class="num">9.9%</td><td>Vehicle entry confirmed only; hold closure until warehouse GRN is attached.</td></tr>
+          <tr><td><strong>Return to Origin (Full Cancel / RTO)</strong></td><td class="num">11</td><td class="num">5.4%</td><td>Full invoice returned or cancelled — route immediately to credit-note control.</td></tr>
+          <tr><td><strong>LR-Only POD / Missing GRN Copy</strong></td><td class="num">15</td><td class="num">7.4%</td><td>Transporter copy or incomplete receiving backup — chase missing buyer GRN.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="priv">
+      <strong>Strict Confidentiality &amp; Benchmark Scope:</strong> All metrics above come from a real-world enterprise evaluation of 172 raw files (130 unique shipments, 740 pages, 203 invoice cases across 14 channels). To protect customer confidentiality, client names, retail buyer identities, invoice numbers, SKU codes, and raw POD scans are strictly private and never published. In a separate 130-case workload comparison on the same corpus, Verify also cut manual human referrals by <strong>59% vs. raw AI</strong> (28 vs. 68 referrals).
+    </div>
+  </section>
+
+  <section>
+    <div class="card">
+      <h2 style="font-size:22px;margin-bottom:14px">Frequently Asked Questions</h2>
+      <details open style="padding:10px 0;border-bottom:1px solid #e3eae8">
+        <summary style="font-weight:650;cursor:pointer;font-size:16px">Where do most FMCG and modern-trade POD deductions actually originate?</summary>
+        <p style="margin-top:8px;color:#48606b;font-size:15px">Across 130 anonymized real-world retail shipments (740 pages, 203 invoice cases), transit damage accounted for only <strong>11.1% (₹79,262)</strong> and short supply only <strong>5.6% (₹40,052)</strong>. Over <strong>56.8% (₹4,06,684 of ₹7,15,985)</strong> originated before dispatch due to wrong/double MRP batches (30.3%) and No-PO/ASN/UPC master-data mismatches (26.5%).</p>
+      </details>
+      <details style="padding:12px 0;border-bottom:1px solid #e3eae8">
+        <summary style="font-weight:650;cursor:pointer;font-size:16px">Why does legacy OCR miss most FMCG POD dispute value?</summary>
+        <p style="margin-top:8px;color:#48606b;font-size:15px">Legacy OCR surfaced only <strong>₹1,27,273</strong> on the same 130 shipments because it missed handwritten remarks and smeared single-invoice discrepancies across multi-invoice bundles. Verify isolated every disputed line to its exact invoice and tax-inclusive rupee amount — capturing <strong>5.6× more verified dispute value (₹7,15,985)</strong> with zero guessed rupee amounts.</p>
+      </details>
+      <details style="padding:12px 0">
+        <summary style="font-weight:650;cursor:pointer;font-size:16px">How quickly can our finance team run this exact audit on our own closed PODs?</summary>
+        <p style="margin-top:8px;color:#48606b;font-size:15px">In <strong>48 business hours with zero ERP or IT integration</strong>. Share up to 10 closed modern-trade or quick-commerce packets under our 1-page Mutual NDA and compare Verify's page-cited Excel findings against your team's own ledger.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div>
+      <h2>Test Verify blind on up to 10 closed POD packets.</h2>
+      <p>Send up to 10 closed modern-trade, quick-commerce, or freight packets (redacted or under our <a href="https://number7ai.com/assets/samples/Verify-1Page-Mutual-NDA.pdf" target="_blank" rel="noopener noreferrer" style="color:#7ce9bf">1-page Mutual NDA ↗</a>) and get a page-cited discrepancy sheet within 48 business hours.</p>
+    </div>
+    <a class="white" href="https://number7ai.com/48-hour-ugly-packet-test/?utm_source=verify-fmcg-130&amp;utm_medium=referral&amp;utm_campaign=cta">Book a free 10-bill check ↗</a>
+  </section>
+</main>
+
+<footer class="wrap row" style="flex-wrap:wrap">
+  <span>Verify by Number7 AI · Anonymized field audit (raw client documents strictly private)</span>
+  <span style="display:flex;gap:16px;flex-wrap:wrap"><a href="./">30 Sample Cases</a><a href="public-100.html">100 Government Bills</a><a href="global-40.html">40 Global Invoices</a><a href="heavy-25.html">25 Multi-Page Binders</a><a href="fmcg-130.html">130 Retail PODs</a><a href="https://number7ai.com/?utm_source=verify-fmcg-130&amp;utm_medium=referral&amp;utm_campaign=footer">Product &amp; Pricing ↗</a><a href="https://number7ai.com/security/?utm_source=verify-fmcg-130&amp;utm_medium=referral&amp;utm_campaign=footer">Security &amp; NDA ↗</a><a href="https://github.com/n7ai/verify-payment-checks" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://number7ai.com/privacy/">Privacy ↗</a></span>
+</footer>
+</body>
+</html>
