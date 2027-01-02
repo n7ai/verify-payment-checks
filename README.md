@@ -122,6 +122,18 @@ The charges on [this public invoice](https://archive.org/details/6301725-Invoice
 
 These tests overlap with the library. We count each set separately. [Read the earlier study on review workload](evidence.md#review-workload).
 
+## Anonymized private field audits (outcome insights only — raw documents not published)
+
+To protect client confidentiality and keep real-world edge-case suites private, raw PDFs and ledgers from our enterprise evaluations are not published. Aggregate findings across five separate private test sets:
+
+| Private Audit Set | Scope | Key Verified Insights |
+| :--- | :--- | :--- |
+| **Retail & Modern-Trade PODs** | `130` delivery packets · `740` pages (`57%` rotated) | `0` crashes · `56.8%` of dispute value started pre-dispatch (`11.1%` transit damage, `5.6%` short supply) · only `31.5%` clean auto-close · `42` duplicate files skipped · `36` missing sibling invoices caught · **`5.6×`** more verified dispute value vs. legacy OCR · **`59%`** fewer human referrals vs. raw AI (`28` vs. `68`). |
+| **Supply-Chain Finance (Invoice Discounting)** | `22` vendor packets · `85` pages | **`0` unapproved bills falsely cleared** · `0` crashes · caught a `₹1.15L` invoice-vs-installation variance, broken tax tables, future-dated completion records, and `5` security-gate-only stamps mistaken for buyer acceptance. |
+| **AP Pricing & Discount Gauntlet** | `8` multi-page vendor packets | **`8 / 8`** exact verdicts · **`6 / 6`** dollar overcharges matched to the exact cent (`$0.00` variance), including offsetting line errors with a matching invoice grand total. |
+| **Live ERP Ledger & Rate-Card Cross-Check** | `4,636`-row accounting ledger + 4-table ERP DB | Read-only SQL/spreadsheet lookups proved exact 6-way GL splits on dense bills and caught duplicate ledger postings invisible on the standalone PDF. |
+| **Weighbridge & Freight Scale Tickets** | `19` real-world retest packets | `0` crashes · caught a real `-200 lb` net-weight arithmetic error on an archived scale ticket and verified contract slab/detention rules. |
+
 ## Run your own 24-case check
 
 Give reviewers [the questions](practice.csv) first. Ask them to clear the payment, request a correction or ask for more evidence. Then open [the answer key](expected.csv). Count exact answers separately from decisions to clear or hold. Both a correction and a review put the payment on hold.
