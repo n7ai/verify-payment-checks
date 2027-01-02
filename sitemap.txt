@@ -1,3 +1,4 @@
 https://n7ai.github.io/verify-payment-checks/
 https://n7ai.github.io/verify-payment-checks/global-40.html
 https://n7ai.github.io/verify-payment-checks/public-100.html
+https://n7ai.github.io/verify-payment-checks/heavy-25.html

@@ -6,7 +6,7 @@ The work was signed off. The bill was still **₹35,400 too high**. Verify check
 
 **[Check the signed bill →](https://n7ai.github.io/verify-payment-checks/#V01)** · [Browse 30 examples](https://n7ai.github.io/verify-payment-checks/) · [Free PDF splitter](https://number7ai.com/tools/mixed-invoice-pdf-splitter/)
 
-**Quick jump:** [Test results](#how-did-verify-do) · [30 examples](#which-payment-are-you-checking) · [Independent 40-invoice global audit](studies/independent-40-invoice-global-audit.md) · [Raw AI comparison](#can-a-single-ai-call-check-an-invoice) · [130-shipment study](studies/fmcg-modern-trade-pod-audit-130.md) · [Run your own check](#run-your-own-24-case-check) · [Free 10-case check](#free-10-case-check-48-business-hours)
+**Quick jump:** [Test results](#how-did-verify-do) · [30 examples](#which-payment-are-you-checking) · [25 heavyweight FOIA binders (758p)](studies/heavyweight-25-packet-public-audit.md) · [Independent 40-invoice global audit](studies/independent-40-invoice-global-audit.md) · [Raw AI comparison](#can-a-single-ai-call-check-an-invoice) · [130-shipment study](studies/fmcg-modern-trade-pod-audit-130.md) · [Run your own check](#run-your-own-24-case-check) · [Free 10-case check](#free-10-case-check-48-business-hours)
 
 ## Would the right bills go through?
 
